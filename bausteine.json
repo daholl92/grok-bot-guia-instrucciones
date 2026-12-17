@@ -1,0 +1,2796 @@
+{
+ "titel": "David Hollmer – Guía de Grok Bot: instrucciones y paquetes de optimización",
+ "quelle": "https://daholl92.github.io/grok-bot-guia-instrucciones/",
+ "pakete": {
+  "schlank": {
+   "name": "Ligero",
+   "beschreibung": "Solo lo esencial: las reglas básicas de seguridad y fiabilidad, las reglas de ahorro más importantes y unos pocos bloques más que aportan mucho y arriesgan poco. Casi siempre solo se añade o se informa, y todo se puede deshacer fácilmente.",
+   "enthaelt": [],
+   "liste": "https://daholl92.github.io/grok-bot-guia-instrucciones/pakete/ligero.md",
+   "neue_bausteine": 10,
+   "bausteine_gesamt": 10
+  },
+  "mittel": {
+   "name": "Medio",
+   "beschreibung": "Una optimización bastante exhaustiva. Incluye todo lo de Ligero, añade las demás reglas de ahorro y además organiza de forma más ahorradora y fiable los perfiles, la memoria, los encargos, las rutinas y las vías de aviso.",
+   "enthaelt": [
+    "schlank"
+   ],
+   "liste": "https://daholl92.github.io/grok-bot-guia-instrucciones/pakete/medio.md",
+   "neue_bausteine": 27,
+   "bausteine_gesamt": 37
+  },
+  "vollumfaenglich": {
+   "name": "Completo",
+   "beschreibung": "Todo lo que tiene sentido para tu sistema de bots. Incluye Medio y Ligero. Después, tu bot hace sobre esta base y con tus valores medidos otras propuestas propias.",
+   "enthaelt": [
+    "schlank",
+    "mittel"
+   ],
+   "liste": "https://daholl92.github.io/grok-bot-guia-instrucciones/pakete/completo.md",
+   "neue_bausteine": 43,
+   "bausteine_gesamt": 80
+  }
+ },
+ "kategorien": [
+  {
+   "id": "grundregeln",
+   "name": "Reglas básicas e informes",
+   "beschreibung": "Reglas que valen para casi cualquier bot: seguridad, comportamiento ante errores, informes fiables."
+  },
+  {
+   "id": "messen",
+   "name": "Medir y evaluar",
+   "beschreibung": "Medir el consumo, recopilar líneas de ahorro, documentar y comprobar los ahorros."
+  },
+  {
+   "id": "profile",
+   "name": "Perfiles, memoria y cuidado de las reglas",
+   "beschreibung": "Mantener ligeros los perfiles, colocar las reglas en el lugar adecuado, cuidar la memoria."
+  },
+  {
+   "id": "auftraege",
+   "name": "Encargos y entregas",
+   "beschreibung": "Plantear buenos encargos y entregar el trabajo de forma limpia y económica."
+  },
+  {
+   "id": "team",
+   "name": "Trabajo en equipo de los bots",
+   "beschreibung": "Roles, vías de aviso, protocolo común, salas de grupo, compartir archivos."
+  },
+  {
+   "id": "routinen",
+   "name": "Rutinas y automatización",
+   "beschreibung": "Revisar rutinas, ajustarlas para que ahorren más, sustituirlas por scripts."
+  },
+  {
+   "id": "werkzeuge",
+   "name": "Herramientas, skills y servicios",
+   "beschreibung": "Scripts, skills, conectores, chuletas; cuándo compensa una herramienta."
+  },
+  {
+   "id": "qualitaet",
+   "name": "Calidad y revisión",
+   "beschreibung": "Líneas rojas, segundo lector, comprobación cruzada, señalar las dudas."
+  },
+  {
+   "id": "selbstverbesserung",
+   "name": "Los bots se mejoran solos",
+   "beschreibung": "Evaluaciones y propuestas basadas en las mediciones. Siempre solo propuestas, nunca cambiar nada sin preguntar."
+  },
+  {
+   "id": "praxis",
+   "name": "Aplicaciones prácticas",
+   "beschreibung": "Modelos listos para ámbitos de uso típicos, como el correo o los manuscritos."
+  },
+  {
+   "id": "lernen",
+   "name": "Aprender y practicar",
+   "beschreibung": "Ejercicios y contraejemplos del volumen 1 para entender, no para incorporar."
+  }
+ ],
+ "alte_bezeichnungen": {
+  "startpaket": {
+   "hinweis": "Las doce reglas básicas son el texto con las doce reglas básicas del prólogo del volumen 2. En los paquetes, estas reglas están repartidas en tres bloques.",
+   "bausteine": [
+    "grundregeln-sicherheit",
+    "grundregeln-sparen-kern",
+    "grundregeln-sparen-ausbau"
+   ]
+  }
+ },
+ "bausteine": [
+  {
+   "id": "grundregeln-sicherheit",
+   "titel": "Reglas básicas de seguridad",
+   "kategorie": "grundregeln",
+   "art": "regel",
+   "paket": "schlank",
+   "reihenfolge_im_paket": 1,
+   "pakete": [
+    "schlank",
+    "mittel",
+    "vollumfaenglich"
+   ],
+   "nutzen": [
+    "calidad",
+    "seguridad"
+   ],
+   "aufwand": "pequeño",
+   "risiko": "bajo a medio",
+   "aendert": "añade una regla al perfil o a las normas de la casa",
+   "bots": "a cada bot por separado (basta con un bot)",
+   "voraussetzungen": [],
+   "alternative_zu": null,
+   "grundregeln_bezug": null,
+   "an_wen": "a tu bot principal y a cada bot que trabaja de forma autónoma",
+   "band": 2,
+   "quelle": "Volumen 2, prólogo (reglas 1 a 4 de las doce reglas básicas)",
+   "wann": "Para todos los bots: cuatro reglas de seguridad y fiabilidad (proteger los originales, no enviar nada, detenerse ante errores, «terminado» solo después de comprobar).",
+   "url": "https://daholl92.github.io/grok-bot-guia-instrucciones/bausteine/grundregeln/grundregeln-sicherheit.md",
+   "anker": "https://daholl92.github.io/grok-bot-guia-instrucciones/#grundregeln-sicherheit"
+  },
+  {
+   "id": "grundregeln-sparen-kern",
+   "titel": "Reglas básicas de ahorro: núcleo",
+   "kategorie": "grundregeln",
+   "art": "regel",
+   "paket": "schlank",
+   "reihenfolge_im_paket": 2,
+   "pakete": [
+    "schlank",
+    "mittel",
+    "vollumfaenglich"
+   ],
+   "nutzen": [
+    "ahorro",
+    "eficiencia",
+    "calidad"
+   ],
+   "aufwand": "pequeño",
+   "risiko": "bajo a medio",
+   "aendert": "añade una regla al perfil o a las normas de la casa",
+   "bots": "a cada bot por separado (basta con un bot)",
+   "voraussetzungen": [],
+   "alternative_zu": null,
+   "grundregeln_bezug": null,
+   "an_wen": "a tu bot principal y a cada bot que trabaja de forma autónoma",
+   "band": 2,
+   "quelle": "Volumen 2, prólogo (reglas 5, 7, 8, 9, 11 y 12 de las doce reglas básicas)",
+   "wann": "Para todos los bots: seis reglas de ahorro con mucho beneficio y poco riesgo (estimar la duración, obtener datos por interfaces, guardar textos largos como archivo, agrupar avisos, no ahorrar nunca en revisiones, informar de repeticiones).",
+   "url": "https://daholl92.github.io/grok-bot-guia-instrucciones/bausteine/grundregeln/grundregeln-sparen-kern.md",
+   "anker": "https://daholl92.github.io/grok-bot-guia-instrucciones/#grundregeln-sparen-kern"
+  },
+  {
+   "id": "b2-k1-1",
+   "titel": "Crea tu registro de mediciones automático",
+   "kategorie": "messen",
+   "art": "protokolldatei",
+   "paket": "schlank",
+   "reihenfolge_im_paket": 3,
+   "pakete": [
+    "schlank",
+    "mittel",
+    "vollumfaenglich"
+   ],
+   "nutzen": [
+    "visión de conjunto",
+    "ahorro"
+   ],
+   "aufwand": "pequeño",
+   "risiko": "bajo",
+   "aendert": "crea un archivo de protocolo y escribe líneas en él",
+   "bots": "sirve también con un solo bot",
+   "voraussetzungen": [],
+   "alternative_zu": null,
+   "grundregeln_bezug": null,
+   "an_wen": "a tu bot principal",
+   "band": 2,
+   "quelle": "Volumen 2, apartado 1.1 Eficiente hasta la solución: medir en lugar de estimar",
+   "wann": "Cuando quieres medir tu consumo: el bot crea un registro de mediciones en el que haces anotar tu estado (apartado 1.1).",
+   "url": "https://daholl92.github.io/grok-bot-guia-instrucciones/bausteine/messen/b2-k1-1.md",
+   "anker": "https://daholl92.github.io/grok-bot-guia-instrucciones/#b2-k1-1"
+  },
+  {
+   "id": "b2-k1-4",
+   "titel": "Haz que tu bot principal te muestre su ficha",
+   "kategorie": "messen",
+   "art": "bericht",
+   "paket": "schlank",
+   "reihenfolge_im_paket": 4,
+   "pakete": [
+    "schlank",
+    "mittel",
+    "vollumfaenglich"
+   ],
+   "nutzen": [
+    "visión de conjunto",
+    "ahorro"
+   ],
+   "aufwand": "pequeño",
+   "risiko": "bajo",
+   "aendert": "solo lee e informa, no cambia nada",
+   "bots": "sirve también con un solo bot",
+   "voraussetzungen": [],
+   "alternative_zu": null,
+   "grundregeln_bezug": null,
+   "an_wen": "a tu bot principal",
+   "band": 2,
+   "quelle": "Volumen 2, apartado 1.3 El expediente",
+   "wann": "Cuando quieres ver una sola vez qué lee tu bot como contexto en cada llamada: perfil, memoria, herramientas e historial (apartado 1.3).",
+   "url": "https://daholl92.github.io/grok-bot-guia-instrucciones/bausteine/messen/b2-k1-4.md",
+   "anker": "https://daholl92.github.io/grok-bot-guia-instrucciones/#b2-k1-4"
+  },
+  {
+   "id": "b2-k5-1",
+   "titel": "Ver todas las rutinas",
+   "kategorie": "routinen",
+   "art": "bericht",
+   "paket": "schlank",
+   "reihenfolge_im_paket": 5,
+   "pakete": [
+    "schlank",
+    "mittel",
+    "vollumfaenglich"
+   ],
+   "nutzen": [
+    "visión de conjunto",
+    "ahorro"
+   ],
+   "aufwand": "pequeño",
+   "risiko": "bajo",
+   "aendert": "solo lee e informa, no cambia nada",
+   "bots": "sirve también con un solo bot",
+   "voraussetzungen": [],
+   "alternative_zu": null,
+   "grundregeln_bezug": null,
+   "an_wen": "a tu bot principal; sirve también con un solo bot",
+   "band": 2,
+   "quelle": "Volumen 2, apartado 5.2 Por qué las rutinas pueden salir tan caras",
+   "wann": "Cuando necesitas una visión de conjunto de todas las rutinas en marcha en tu equipo (apartado 5.2).",
+   "url": "https://daholl92.github.io/grok-bot-guia-instrucciones/bausteine/routinen/b2-k5-1.md",
+   "anker": "https://daholl92.github.io/grok-bot-guia-instrucciones/#b2-k5-1"
+  },
+  {
+   "id": "b2-k8-1",
+   "titel": "Fija líneas rojas para tus tareas",
+   "kategorie": "qualitaet",
+   "art": "bericht",
+   "paket": "schlank",
+   "reihenfolge_im_paket": 6,
+   "pakete": [
+    "schlank",
+    "mittel",
+    "vollumfaenglich"
+   ],
+   "nutzen": [
+    "calidad",
+    "seguridad"
+   ],
+   "aufwand": "pequeño",
+   "risiko": "bajo",
+   "aendert": "solo lee e informa, no cambia nada",
+   "bots": "sirve también con un solo bot",
+   "voraussetzungen": [],
+   "alternative_zu": null,
+   "grundregeln_bezug": null,
+   "an_wen": "a tu bot principal",
+   "band": 2,
+   "quelle": "Volumen 2, apartado 8.3 Cinco líneas rojas que tu bot no debe cruzar (si lo configuras así)",
+   "wann": "Cuando quieres fijar qué revisiones no pueden desaparecer nunca al ahorrar (apartado 8.3).",
+   "url": "https://daholl92.github.io/grok-bot-guia-instrucciones/bausteine/qualitaet/b2-k8-1.md",
+   "anker": "https://daholl92.github.io/grok-bot-guia-instrucciones/#b2-k8-1"
+  },
+  {
+   "id": "b2-k3-4",
+   "titel": "Introduce la carta de entrega como norma de la casa",
+   "kategorie": "auftraege",
+   "art": "regel",
+   "paket": "schlank",
+   "reihenfolge_im_paket": 7,
+   "pakete": [
+    "schlank",
+    "mittel",
+    "vollumfaenglich"
+   ],
+   "nutzen": [
+    "ahorro",
+    "calidad"
+   ],
+   "aufwand": "pequeño",
+   "risiko": "bajo a medio",
+   "aendert": "añade una regla al perfil o a las normas de la casa",
+   "bots": "a cada bot por separado (basta con un bot)",
+   "voraussetzungen": [],
+   "alternative_zu": null,
+   "grundregeln_bezug": null,
+   "an_wen": "a cada bot que entrega trabajo",
+   "band": 2,
+   "quelle": "Volumen 2, apartado 3.4 Cartas breves en lugar de chats",
+   "wann": "Cuando los bots se entregan trabajo y solo deben pasarse cartas breves en lugar de historiales de conversación enteros (apartado 3.4).",
+   "url": "https://daholl92.github.io/grok-bot-guia-instrucciones/bausteine/auftraege/b2-k3-4.md",
+   "anker": "https://daholl92.github.io/grok-bot-guia-instrucciones/#b2-k3-4"
+  },
+  {
+   "id": "b2-k4-2",
+   "titel": "Crea una plantilla de encargo",
+   "kategorie": "auftraege",
+   "art": "vorlage",
+   "paket": "schlank",
+   "reihenfolge_im_paket": 8,
+   "pakete": [
+    "schlank",
+    "mittel",
+    "vollumfaenglich"
+   ],
+   "nutzen": [
+    "ahorro",
+    "calidad",
+    "eficiencia"
+   ],
+   "aufwand": "pequeño",
+   "risiko": "bajo",
+   "aendert": "crea una plantilla o un perfil",
+   "bots": "sirve también con un solo bot",
+   "voraussetzungen": [],
+   "alternative_zu": null,
+   "grundregeln_bezug": {
+    "art": "verweis",
+    "bausteine": [
+     "grundregeln-sicherheit"
+    ]
+   },
+   "an_wen": "a tu bot principal",
+   "band": 2,
+   "quelle": "Volumen 2, apartado 4.3 Cinco líneas para un buen encargo",
+   "wann": "Cuando quieres plantear los encargos grandes siempre con los mismos cinco datos (apartado 4.3).",
+   "url": "https://daholl92.github.io/grok-bot-guia-instrucciones/bausteine/auftraege/b2-k4-2.md",
+   "anker": "https://daholl92.github.io/grok-bot-guia-instrucciones/#b2-k4-2"
+  },
+  {
+   "id": "b2-k6-2",
+   "titel": "Fija la escalera de lectura como regla",
+   "kategorie": "werkzeuge",
+   "art": "regel",
+   "paket": "schlank",
+   "reihenfolge_im_paket": 9,
+   "pakete": [
+    "schlank",
+    "mittel",
+    "vollumfaenglich"
+   ],
+   "nutzen": [
+    "ahorro"
+   ],
+   "aufwand": "pequeño",
+   "risiko": "bajo a medio",
+   "aendert": "añade una regla al perfil o a las normas de la casa",
+   "bots": "sirve también con un solo bot",
+   "voraussetzungen": [],
+   "alternative_zu": null,
+   "grundregeln_bezug": null,
+   "an_wen": "a tu bot principal, como norma de la casa para todos los bots",
+   "band": 2,
+   "quelle": "Volumen 2, apartado 6.3 La escalera de lectura",
+   "wann": "Cuando quieres que tus bots obtengan información de la red siempre por la vía más ahorradora (apartado 6.3).",
+   "url": "https://daholl92.github.io/grok-bot-guia-instrucciones/bausteine/werkzeuge/b2-k6-2.md",
+   "anker": "https://daholl92.github.io/grok-bot-guia-instrucciones/#b2-k6-2"
+  },
+  {
+   "id": "b2-k8-2",
+   "titel": "Fijar las líneas rojas como norma de la casa",
+   "kategorie": "qualitaet",
+   "art": "regel",
+   "paket": "schlank",
+   "reihenfolge_im_paket": 10,
+   "pakete": [
+    "schlank",
+    "mittel",
+    "vollumfaenglich"
+   ],
+   "nutzen": [
+    "calidad",
+    "seguridad"
+   ],
+   "aufwand": "pequeño",
+   "risiko": "bajo a medio",
+   "aendert": "añade una regla al perfil o a las normas de la casa",
+   "bots": "sirve también con un solo bot",
+   "voraussetzungen": [
+    "b2-k8-1"
+   ],
+   "alternative_zu": null,
+   "grundregeln_bezug": null,
+   "an_wen": "a tu bot principal",
+   "band": 2,
+   "quelle": "Volumen 2, apartado 8.3 Cinco líneas rojas que tu bot no debe cruzar (si lo configuras así)",
+   "wann": "Cuando las líneas rojas deben valer como norma de la casa para todos los bots (apartado 8.3).",
+   "url": "https://daholl92.github.io/grok-bot-guia-instrucciones/bausteine/qualitaet/b2-k8-2.md",
+   "anker": "https://daholl92.github.io/grok-bot-guia-instrucciones/#b2-k8-2"
+  },
+  {
+   "id": "grundregeln-sparen-ausbau",
+   "titel": "Reglas básicas de ahorro: ampliación",
+   "kategorie": "grundregeln",
+   "art": "regel",
+   "paket": "mittel",
+   "reihenfolge_im_paket": 1,
+   "pakete": [
+    "mittel",
+    "vollumfaenglich"
+   ],
+   "nutzen": [
+    "ahorro",
+    "eficiencia"
+   ],
+   "aufwand": "medio",
+   "risiko": "bajo a medio",
+   "aendert": "añade una regla al perfil o a las normas de la casa",
+   "bots": "a cada bot por separado (basta con un bot)",
+   "voraussetzungen": [],
+   "alternative_zu": null,
+   "grundregeln_bezug": null,
+   "an_wen": "a tu bot principal y a cada bot que trabaja de forma autónoma",
+   "band": 2,
+   "quelle": "Volumen 2, prólogo (reglas 6 y 10 de las doce reglas básicas)",
+   "wann": "Cuando quieres seguir después de las reglas básicas: dos reglas que afectan a scripts, carpetas y rutinas (scripts en lugar de leer, revisar las rutinas antes de crearlas). Para ello, el bot crea una carpeta para scripts.",
+   "url": "https://daholl92.github.io/grok-bot-guia-instrucciones/bausteine/grundregeln/grundregeln-sparen-ausbau.md",
+   "anker": "https://daholl92.github.io/grok-bot-guia-instrucciones/#grundregeln-sparen-ausbau"
+  },
+  {
+   "id": "b2-k2-1",
+   "titel": "Quita las reglas especializadas del perfil del bot principal",
+   "kategorie": "profile",
+   "art": "bericht",
+   "paket": "mittel",
+   "reihenfolge_im_paket": 2,
+   "pakete": [
+    "mittel",
+    "vollumfaenglich"
+   ],
+   "nutzen": [
+    "ahorro"
+   ],
+   "aufwand": "medio",
+   "risiko": "bajo",
+   "aendert": "solo lee e informa, no cambia nada",
+   "bots": "tiene sentido solo con varios bots",
+   "voraussetzungen": [],
+   "alternative_zu": null,
+   "grundregeln_bezug": null,
+   "an_wen": "a tu bot principal",
+   "band": 2,
+   "quelle": "Volumen 2, apartado 2.4 Mantener ligero el bot principal",
+   "wann": "Cuando el perfil de tu bot principal contiene demasiado trabajo especializado y quieres aligerarlo (apartado 2.4).",
+   "url": "https://daholl92.github.io/grok-bot-guia-instrucciones/bausteine/profile/b2-k2-1.md",
+   "anker": "https://daholl92.github.io/grok-bot-guia-instrucciones/#b2-k2-1"
+  },
+  {
+   "id": "b2-k3-2",
+   "titel": "Mide las fichas de tus bots más importantes",
+   "kategorie": "profile",
+   "art": "bericht",
+   "paket": "mittel",
+   "reihenfolge_im_paket": 3,
+   "pakete": [
+    "mittel",
+    "vollumfaenglich"
+   ],
+   "nutzen": [
+    "ahorro"
+   ],
+   "aufwand": "pequeño",
+   "risiko": "bajo",
+   "aendert": "solo lee e informa, no cambia nada",
+   "bots": "a cada bot por separado (basta con un bot)",
+   "voraussetzungen": [],
+   "alternative_zu": null,
+   "grundregeln_bezug": null,
+   "an_wen": "a cada bot que midas, por separado",
+   "band": 2,
+   "quelle": "Volumen 2, apartado 3.2 Qué hay en el expediente y por qué importa",
+   "wann": "Cuando quieres saber cuánto ocupan el perfil y la memoria de un bot y qué sobra en ellos (apartado 3.2).",
+   "url": "https://daholl92.github.io/grok-bot-guia-instrucciones/bausteine/profile/b2-k3-2.md",
+   "anker": "https://daholl92.github.io/grok-bot-guia-instrucciones/#b2-k3-2"
+  },
+  {
+   "id": "b2-k3-6",
+   "titel": "Revisa si tus rutinas tienen historiales largos",
+   "kategorie": "routinen",
+   "art": "bericht",
+   "paket": "mittel",
+   "reihenfolge_im_paket": 4,
+   "pakete": [
+    "mittel",
+    "vollumfaenglich"
+   ],
+   "nutzen": [
+    "ahorro"
+   ],
+   "aufwand": "pequeño",
+   "risiko": "bajo",
+   "aendert": "solo lee e informa, no cambia nada",
+   "bots": "sirve también con un solo bot",
+   "voraussetzungen": [],
+   "alternative_zu": null,
+   "grundregeln_bezug": null,
+   "an_wen": "a tu bot principal",
+   "band": 2,
+   "quelle": "Volumen 2, apartado 3.6 ¿Seguir trabajando o empezar de cero?",
+   "wann": "Cuando una rutina se ejecuta en un bot con un historial de conversación largo y debe mudarse a un bot nuevo (apartado 3.6).",
+   "url": "https://daholl92.github.io/grok-bot-guia-instrucciones/bausteine/routinen/b2-k3-6.md",
+   "anker": "https://daholl92.github.io/grok-bot-guia-instrucciones/#b2-k3-6"
+  },
+  {
+   "id": "b2-k5-2",
+   "titel": "Aplica el semáforo a tus rutinas",
+   "kategorie": "routinen",
+   "art": "bericht",
+   "paket": "mittel",
+   "reihenfolge_im_paket": 5,
+   "pakete": [
+    "mittel",
+    "vollumfaenglich"
+   ],
+   "nutzen": [
+    "ahorro"
+   ],
+   "aufwand": "pequeño",
+   "risiko": "bajo",
+   "aendert": "solo lee e informa, no cambia nada",
+   "bots": "sirve también con un solo bot",
+   "voraussetzungen": [
+    "b2-k5-1"
+   ],
+   "alternative_zu": null,
+   "grundregeln_bezug": null,
+   "an_wen": "a tu bot principal",
+   "band": 2,
+   "quelle": "Volumen 2, apartado 5.3 Cinco ajustes para cada rutina",
+   "wann": "Cuando quieres ajustar tus rutinas más frecuentes para que ahorren más (apartado 5.3).",
+   "url": "https://daholl92.github.io/grok-bot-guia-instrucciones/bausteine/routinen/b2-k5-2.md",
+   "anker": "https://daholl92.github.io/grok-bot-guia-instrucciones/#b2-k5-2"
+  },
+  {
+   "id": "b2-k7-3",
+   "titel": "Medir perfiles, skills y memoria",
+   "kategorie": "profile",
+   "art": "bericht",
+   "paket": "mittel",
+   "reihenfolge_im_paket": 6,
+   "pakete": [
+    "mittel",
+    "vollumfaenglich"
+   ],
+   "nutzen": [
+    "visión de conjunto"
+   ],
+   "aufwand": "pequeño",
+   "risiko": "bajo",
+   "aendert": "solo lee e informa, no cambia nada",
+   "bots": "sirve también con un solo bot",
+   "voraussetzungen": [],
+   "alternative_zu": "b2-k3-2",
+   "grundregeln_bezug": null,
+   "an_wen": "a tu bot principal",
+   "band": 2,
+   "quelle": "Volumen 2, apartado 7.1 La longitud de mis perfiles",
+   "wann": "Cuando quieres medir el perfil, los skills y la memoria de tus bots más grandes (apartado 7.1).",
+   "url": "https://daholl92.github.io/grok-bot-guia-instrucciones/bausteine/profile/b2-k7-3.md",
+   "anker": "https://daholl92.github.io/grok-bot-guia-instrucciones/#b2-k7-3"
+  },
+  {
+   "id": "b1-k4-7",
+   "titel": "Modelo: pasar una regla a la memoria",
+   "kategorie": "profile",
+   "art": "regel",
+   "paket": "mittel",
+   "reihenfolge_im_paket": 7,
+   "pakete": [
+    "mittel",
+    "vollumfaenglich"
+   ],
+   "nutzen": [
+    "calidad"
+   ],
+   "aufwand": "pequeño",
+   "risiko": "bajo a medio",
+   "aendert": "añade una regla al perfil o a las normas de la casa",
+   "bots": "sirve también con un solo bot",
+   "voraussetzungen": [],
+   "alternative_zu": null,
+   "grundregeln_bezug": null,
+   "an_wen": "",
+   "band": 1,
+   "quelle": "Volumen 1, 4.6 Hacer que recuerde las reglas",
+   "wann": "Cuando una corrección debe valer siempre en adelante (apartado 4.6).",
+   "url": "https://daholl92.github.io/grok-bot-guia-instrucciones/bausteine/profile/b1-k4-7.md",
+   "anker": "https://daholl92.github.io/grok-bot-guia-instrucciones/#b1-k4-7"
+  },
+  {
+   "id": "b1-k7-1",
+   "titel": "Modelo: de un flujo nace un skill",
+   "kategorie": "werkzeuge",
+   "art": "vorlage",
+   "paket": "mittel",
+   "reihenfolge_im_paket": 8,
+   "pakete": [
+    "mittel",
+    "vollumfaenglich"
+   ],
+   "nutzen": [
+    "eficiencia"
+   ],
+   "aufwand": "medio",
+   "risiko": "bajo",
+   "aendert": "crea una plantilla o un perfil",
+   "bots": "sirve también con un solo bot",
+   "voraussetzungen": [],
+   "alternative_zu": null,
+   "grundregeln_bezug": null,
+   "an_wen": "",
+   "band": 1,
+   "quelle": "Volumen 1, 7.3 Crear un skill",
+   "wann": "Cuando un proceso ha funcionado bien y en adelante debe poder iniciarse con una frase (apartado 7.3).",
+   "url": "https://daholl92.github.io/grok-bot-guia-instrucciones/bausteine/werkzeuge/b1-k7-1.md",
+   "anker": "https://daholl92.github.io/grok-bot-guia-instrucciones/#b1-k7-1"
+  },
+  {
+   "id": "b1-k8-3",
+   "titel": "Plantilla: señalar las dudas",
+   "kategorie": "qualitaet",
+   "art": "regel",
+   "paket": "mittel",
+   "reihenfolge_im_paket": 9,
+   "pakete": [
+    "mittel",
+    "vollumfaenglich"
+   ],
+   "nutzen": [
+    "calidad"
+   ],
+   "aufwand": "pequeño",
+   "risiko": "bajo a medio",
+   "aendert": "añade una regla al perfil o a las normas de la casa",
+   "bots": "sirve también con un solo bot",
+   "voraussetzungen": [],
+   "alternative_zu": null,
+   "grundregeln_bezug": null,
+   "an_wen": "",
+   "band": 1,
+   "quelle": "Volumen 1, 8.6 Tu plan de muestreo",
+   "wann": "Cuando el bot debe nombrar al final de cada informe los puntos más dudosos (apartado 8.6).",
+   "url": "https://daholl92.github.io/grok-bot-guia-instrucciones/bausteine/qualitaet/b1-k8-3.md",
+   "anker": "https://daholl92.github.io/grok-bot-guia-instrucciones/#b1-k8-3"
+  },
+  {
+   "id": "b1-k16-1",
+   "titel": "Plantilla: conectar un servicio",
+   "kategorie": "werkzeuge",
+   "art": "vorlage",
+   "paket": "mittel",
+   "reihenfolge_im_paket": 10,
+   "pakete": [
+    "mittel",
+    "vollumfaenglich"
+   ],
+   "nutzen": [
+    "ahorro",
+    "eficiencia"
+   ],
+   "aufwand": "medio",
+   "risiko": "bajo",
+   "aendert": "crea una plantilla o un perfil",
+   "bots": "sirve también con un solo bot",
+   "voraussetzungen": [],
+   "alternative_zu": null,
+   "grundregeln_bezug": {
+    "art": "teil",
+    "bausteine": [
+     "grundregeln-sparen-kern",
+     "grundregeln-sicherheit"
+    ]
+   },
+   "an_wen": "",
+   "band": 1,
+   "quelle": "Volumen 1, 16.1 Conectar aplicaciones: conectores y plugins",
+   "wann": "Cuando el bot debe conectar otro servicio, por ejemplo el correo o el calendario (apartado 16.1).",
+   "url": "https://daholl92.github.io/grok-bot-guia-instrucciones/bausteine/werkzeuge/b1-k16-1.md",
+   "anker": "https://daholl92.github.io/grok-bot-guia-instrucciones/#b1-k16-1"
+  },
+  {
+   "id": "b1-anhang-2",
+   "titel": "Plantilla 2: ficha de un bot (capítulo 4)",
+   "kategorie": "profile",
+   "art": "vorlage",
+   "paket": "mittel",
+   "reihenfolge_im_paket": 11,
+   "pakete": [
+    "mittel",
+    "vollumfaenglich"
+   ],
+   "nutzen": [
+    "calidad"
+   ],
+   "aufwand": "pequeño",
+   "risiko": "bajo",
+   "aendert": "crea una plantilla o un perfil",
+   "bots": "sirve también con un solo bot",
+   "voraussetzungen": [],
+   "alternative_zu": null,
+   "grundregeln_bezug": {
+    "art": "teil",
+    "bausteine": [
+     "grundregeln-sicherheit"
+    ]
+   },
+   "an_wen": "",
+   "band": 1,
+   "quelle": "Volumen 1, apéndice",
+   "wann": "Cuando das a un bot una ficha como perfil (capítulo 4).",
+   "url": "https://daholl92.github.io/grok-bot-guia-instrucciones/bausteine/profile/b1-anhang-2.md",
+   "anker": "https://daholl92.github.io/grok-bot-guia-instrucciones/#b1-anhang-2"
+  },
+  {
+   "id": "b1-anhang-3",
+   "titel": "Plantilla 3: normas de la casa (capítulo 6)",
+   "kategorie": "grundregeln",
+   "art": "regel",
+   "paket": "mittel",
+   "reihenfolge_im_paket": 12,
+   "pakete": [
+    "mittel",
+    "vollumfaenglich"
+   ],
+   "nutzen": [
+    "calidad",
+    "seguridad"
+   ],
+   "aufwand": "pequeño",
+   "risiko": "bajo a medio",
+   "aendert": "añade una regla al perfil o a las normas de la casa",
+   "bots": "a cada bot por separado (basta con un bot)",
+   "voraussetzungen": [],
+   "alternative_zu": null,
+   "grundregeln_bezug": {
+    "art": "teil",
+    "bausteine": [
+     "grundregeln-sicherheit"
+    ]
+   },
+   "an_wen": "",
+   "band": 1,
+   "quelle": "Volumen 1, apéndice",
+   "wann": "Cuando fijas normas de la casa para tu equipo de bots (capítulo 6).",
+   "url": "https://daholl92.github.io/grok-bot-guia-instrucciones/bausteine/grundregeln/b1-anhang-3.md",
+   "anker": "https://daholl92.github.io/grok-bot-guia-instrucciones/#b1-anhang-3"
+  },
+  {
+   "id": "b2-k1-3",
+   "titel": "Norma de la casa: indicar la hora de inicio, estimar la duración, investigar primero",
+   "kategorie": "grundregeln",
+   "art": "regel",
+   "paket": "mittel",
+   "reihenfolge_im_paket": 13,
+   "pakete": [
+    "mittel",
+    "vollumfaenglich"
+   ],
+   "nutzen": [
+    "ahorro",
+    "eficiencia",
+    "calidad"
+   ],
+   "aufwand": "pequeño",
+   "risiko": "bajo a medio",
+   "aendert": "añade una regla al perfil o a las normas de la casa",
+   "bots": "a cada bot por separado (basta con un bot)",
+   "voraussetzungen": [],
+   "alternative_zu": null,
+   "grundregeln_bezug": {
+    "art": "teil",
+    "bausteine": [
+     "grundregeln-sparen-kern",
+     "grundregeln-sparen-ausbau"
+    ]
+   },
+   "an_wen": "a tu bot principal, como norma de la casa para todos los bots",
+   "band": 2,
+   "quelle": "Volumen 2, apartado 1.1 Eficiente hasta la solución: medir en lugar de estimar",
+   "wann": "Cuando quieres que tus bots indiquen la hora de inicio y la duración estimada en las tareas grandes y busquen brevemente herramientas ya hechas antes de construir algo ellos mismos (apartado 1.1).",
+   "url": "https://daholl92.github.io/grok-bot-guia-instrucciones/bausteine/grundregeln/b2-k1-3.md",
+   "anker": "https://daholl92.github.io/grok-bot-guia-instrucciones/#b2-k1-3"
+  },
+  {
+   "id": "b2-k1-2",
+   "titel": "Monta un sistema completo de tarjetas de tareas",
+   "kategorie": "messen",
+   "art": "regel",
+   "paket": "mittel",
+   "reihenfolge_im_paket": 14,
+   "pakete": [
+    "mittel",
+    "vollumfaenglich"
+   ],
+   "nutzen": [
+    "visión de conjunto"
+   ],
+   "aufwand": "grande",
+   "risiko": "medio",
+   "aendert": "crea reglas, una herramienta y carpetas",
+   "bots": "sirve también con un solo bot",
+   "voraussetzungen": [],
+   "alternative_zu": null,
+   "grundregeln_bezug": null,
+   "an_wen": "a tu bot principal",
+   "band": 2,
+   "quelle": "Volumen 2, apartado 1.2 La tarjeta de tareas: visión de conjunto y medida de ahorro indirecta",
+   "wann": "Su finalidad es la visión de conjunto. Tú y tu bot principal debéis ver de un vistazo qué encargos están en marcha, cuáles están atascados y cuáles cuestan bastante más tiempo o consumo de lo previsto.",
+   "url": "https://daholl92.github.io/grok-bot-guia-instrucciones/bausteine/messen/b2-k1-2.md",
+   "anker": "https://daholl92.github.io/grok-bot-guia-instrucciones/#b2-k1-2"
+  },
+  {
+   "id": "b2-k2-4",
+   "titel": "Afina el perfil de tu bot principal",
+   "kategorie": "team",
+   "art": "regel",
+   "paket": "mittel",
+   "reihenfolge_im_paket": 15,
+   "pakete": [
+    "mittel",
+    "vollumfaenglich"
+   ],
+   "nutzen": [
+    "ahorro"
+   ],
+   "aufwand": "pequeño",
+   "risiko": "bajo a medio",
+   "aendert": "añade una regla al perfil o a las normas de la casa",
+   "bots": "tiene sentido solo con varios bots",
+   "voraussetzungen": [],
+   "alternative_zu": null,
+   "grundregeln_bezug": null,
+   "an_wen": "a tu bot principal",
+   "band": 2,
+   "quelle": "Volumen 2, apartado 2.4 Mantener ligero el bot principal",
+   "wann": "Cuando tu bot principal solo debe repartir e informar, pero no hacer trabajo especializado (apartado 2.4).",
+   "url": "https://daholl92.github.io/grok-bot-guia-instrucciones/bausteine/team/b2-k2-4.md",
+   "anker": "https://daholl92.github.io/grok-bot-guia-instrucciones/#b2-k2-4"
+  },
+  {
+   "id": "b2-k2-5",
+   "titel": "Introduce la regla contra el ping-pong",
+   "kategorie": "team",
+   "art": "regel",
+   "paket": "mittel",
+   "reihenfolge_im_paket": 16,
+   "pakete": [
+    "mittel",
+    "vollumfaenglich"
+   ],
+   "nutzen": [
+    "ahorro"
+   ],
+   "aufwand": "pequeño",
+   "risiko": "bajo a medio",
+   "aendert": "añade una regla al perfil o a las normas de la casa",
+   "bots": "tiene sentido solo con varios bots",
+   "voraussetzungen": [],
+   "alternative_zu": null,
+   "grundregeln_bezug": {
+    "art": "teil",
+    "bausteine": [
+     "grundregeln-sparen-kern"
+    ]
+   },
+   "an_wen": "a cada bot que trabaja con otros bots",
+   "band": 2,
+   "quelle": "Volumen 2, apartado 2.5 Ping-pong entre bots",
+   "wann": "Cuando las cortesías y los avisos intermedios entre tus bots gastan tokens innecesariamente (apartado 2.5).",
+   "url": "https://daholl92.github.io/grok-bot-guia-instrucciones/bausteine/team/b2-k2-5.md",
+   "anker": "https://daholl92.github.io/grok-bot-guia-instrucciones/#b2-k2-5"
+  },
+  {
+   "id": "b2-k2-9",
+   "titel": "Norma de la casa: iniciar ayudantes solo cuando compensa",
+   "kategorie": "team",
+   "art": "regel",
+   "paket": "mittel",
+   "reihenfolge_im_paket": 17,
+   "pakete": [
+    "mittel",
+    "vollumfaenglich"
+   ],
+   "nutzen": [
+    "ahorro"
+   ],
+   "aufwand": "pequeño",
+   "risiko": "bajo a medio",
+   "aendert": "añade una regla al perfil o a las normas de la casa",
+   "bots": "tiene sentido solo con varios bots",
+   "voraussetzungen": [],
+   "alternative_zu": null,
+   "grundregeln_bezug": null,
+   "an_wen": "a tu bot principal, como norma de la casa para todos los bots",
+   "band": 2,
+   "quelle": "Volumen 2, apartado 2.8 Cuándo un ayudante cuesta más de lo que ahorra",
+   "wann": "Cuando no quieres que tus bots inicien un ayudante o un subbot para cualquier pequeñez (apartado 2.8).",
+   "url": "https://daholl92.github.io/grok-bot-guia-instrucciones/bausteine/team/b2-k2-9.md",
+   "anker": "https://daholl92.github.io/grok-bot-guia-instrucciones/#b2-k2-9"
+  },
+  {
+   "id": "b2-k3-3",
+   "titel": "Fija un presupuesto de caracteres",
+   "kategorie": "profile",
+   "art": "regel",
+   "paket": "mittel",
+   "reihenfolge_im_paket": 18,
+   "pakete": [
+    "mittel",
+    "vollumfaenglich"
+   ],
+   "nutzen": [
+    "ahorro"
+   ],
+   "aufwand": "pequeño",
+   "risiko": "bajo a medio",
+   "aendert": "añade una regla al perfil o a las normas de la casa",
+   "bots": "a cada bot por separado (basta con un bot)",
+   "voraussetzungen": [
+    "b2-k3-2"
+   ],
+   "alternative_zu": null,
+   "grundregeln_bezug": null,
+   "an_wen": "a cada uno de estos bots por separado",
+   "band": 2,
+   "quelle": "Volumen 2, apartado 3.3 Un límite de caracteres para el perfil y la memoria",
+   "wann": "Cuando quieres limitar la longitud del perfil de un bot (apartado 3.3).",
+   "url": "https://daholl92.github.io/grok-bot-guia-instrucciones/bausteine/profile/b2-k3-3.md",
+   "anker": "https://daholl92.github.io/grok-bot-guia-instrucciones/#b2-k3-3"
+  },
+  {
+   "id": "b2-k3-5",
+   "titel": "Acostúmbrate a usar punteros",
+   "kategorie": "auftraege",
+   "art": "regel",
+   "paket": "mittel",
+   "reihenfolge_im_paket": 19,
+   "pakete": [
+    "mittel",
+    "vollumfaenglich"
+   ],
+   "nutzen": [
+    "ahorro"
+   ],
+   "aufwand": "pequeño",
+   "risiko": "bajo a medio",
+   "aendert": "añade una regla al perfil o a las normas de la casa",
+   "bots": "a cada bot por separado (basta con un bot)",
+   "voraussetzungen": [],
+   "alternative_zu": null,
+   "grundregeln_bezug": {
+    "art": "teil",
+    "bausteine": [
+     "grundregeln-sparen-kern"
+    ]
+   },
+   "an_wen": "a cada bot por separado",
+   "band": 2,
+   "quelle": "Volumen 2, apartado 3.5 Referencias en lugar de contenidos",
+   "wann": "Cuando los resultados largos deben guardarse como archivo y resumirse solo brevemente en el chat (apartado 3.5).",
+   "url": "https://daholl92.github.io/grok-bot-guia-instrucciones/bausteine/auftraege/b2-k3-5.md",
+   "anker": "https://daholl92.github.io/grok-bot-guia-instrucciones/#b2-k3-5"
+  },
+  {
+   "id": "b2-k4-4",
+   "titel": "Reescribe tus rutinas para que se centren en el resultado",
+   "kategorie": "routinen",
+   "art": "regel",
+   "paket": "mittel",
+   "reihenfolge_im_paket": 20,
+   "pakete": [
+    "mittel",
+    "vollumfaenglich"
+   ],
+   "nutzen": [
+    "ahorro"
+   ],
+   "aufwand": "medio",
+   "risiko": "bajo a medio",
+   "aendert": "añade una regla al perfil o a las normas de la casa",
+   "bots": "a cada bot por separado (basta con un bot)",
+   "voraussetzungen": [],
+   "alternative_zu": null,
+   "grundregeln_bezug": null,
+   "an_wen": "al bot al que pertenece la rutina",
+   "band": 2,
+   "quelle": "Volumen 2, apartado 4.5 El resultado en lugar de la receta",
+   "wann": "Cuando una rutina debe describir solo el resultado y avisar solo cuando haga falta (apartado 4.5).",
+   "url": "https://daholl92.github.io/grok-bot-guia-instrucciones/bausteine/routinen/b2-k4-4.md",
+   "anker": "https://daholl92.github.io/grok-bot-guia-instrucciones/#b2-k4-4"
+  },
+  {
+   "id": "b2-k4-3",
+   "titel": "Plan y prueba para encargos grandes",
+   "kategorie": "auftraege",
+   "art": "regel",
+   "paket": "mittel",
+   "reihenfolge_im_paket": 21,
+   "pakete": [
+    "mittel",
+    "vollumfaenglich"
+   ],
+   "nutzen": [
+    "ahorro",
+    "calidad"
+   ],
+   "aufwand": "pequeño",
+   "risiko": "bajo a medio",
+   "aendert": "añade una regla al perfil o a las normas de la casa",
+   "bots": "a cada bot por separado (basta con un bot)",
+   "voraussetzungen": [],
+   "alternative_zu": null,
+   "grundregeln_bezug": null,
+   "an_wen": "a cada bot que recibe encargos grandes",
+   "band": 2,
+   "quelle": "Volumen 2, apartado 4.6 Primero el plan",
+   "wann": "Cuando el bot debe mostrar primero un plan breve en los encargos grandes (apartado 4.6).",
+   "url": "https://daholl92.github.io/grok-bot-guia-instrucciones/bausteine/auftraege/b2-k4-3.md",
+   "anker": "https://daholl92.github.io/grok-bot-guia-instrucciones/#b2-k4-3"
+  },
+  {
+   "id": "b2-k6-1",
+   "titel": "Crea chuletas para tus servicios",
+   "kategorie": "werkzeuge",
+   "art": "vorlage",
+   "paket": "mittel",
+   "reihenfolge_im_paket": 22,
+   "pakete": [
+    "mittel",
+    "vollumfaenglich"
+   ],
+   "nutzen": [
+    "ahorro",
+    "eficiencia"
+   ],
+   "aufwand": "medio",
+   "risiko": "bajo",
+   "aendert": "crea una plantilla o un perfil",
+   "bots": "a cada bot por separado (basta con un bot)",
+   "voraussetzungen": [],
+   "alternative_zu": null,
+   "grundregeln_bezug": null,
+   "an_wen": "a cada bot que trabaja con regularidad con servicios",
+   "band": 2,
+   "quelle": "Volumen 2, apartado 6.5 Chuletas y registro de errores",
+   "wann": "Cuando los bots trabajan con regularidad con servicios y deben aprender de los errores (apartado 6.5).",
+   "url": "https://daholl92.github.io/grok-bot-guia-instrucciones/bausteine/werkzeuge/b2-k6-1.md",
+   "anker": "https://daholl92.github.io/grok-bot-guia-instrucciones/#b2-k6-1"
+  },
+  {
+   "id": "b2-k7-4",
+   "titel": "Colocar a partir de ahora las reglas nuevas en el lugar correcto",
+   "kategorie": "profile",
+   "art": "regel",
+   "paket": "mittel",
+   "reihenfolge_im_paket": 23,
+   "pakete": [
+    "mittel",
+    "vollumfaenglich"
+   ],
+   "nutzen": [
+    "ahorro",
+    "calidad"
+   ],
+   "aufwand": "pequeño",
+   "risiko": "bajo a medio",
+   "aendert": "añade una regla al perfil o a las normas de la casa",
+   "bots": "a cada bot por separado (basta con un bot)",
+   "voraussetzungen": [],
+   "alternative_zu": null,
+   "grundregeln_bezug": null,
+   "an_wen": "a tu bot principal",
+   "band": 2,
+   "quelle": "Volumen 2, apartado 7.3 ¿Qué regla va en qué lugar?",
+   "wann": "Cuando las reglas nuevas deben ir en adelante al lugar adecuado, y no automáticamente al perfil (apartado 7.3).",
+   "url": "https://daholl92.github.io/grok-bot-guia-instrucciones/bausteine/profile/b2-k7-4.md",
+   "anker": "https://daholl92.github.io/grok-bot-guia-instrucciones/#b2-k7-4"
+  },
+  {
+   "id": "b2-k9-2",
+   "titel": "Línea de ahorro al final de cada informe",
+   "kategorie": "messen",
+   "art": "regel",
+   "paket": "mittel",
+   "reihenfolge_im_paket": 24,
+   "pakete": [
+    "mittel",
+    "vollumfaenglich"
+   ],
+   "nutzen": [
+    "ahorro"
+   ],
+   "aufwand": "pequeño",
+   "risiko": "bajo a medio",
+   "aendert": "añade una regla al perfil o a las normas de la casa",
+   "bots": "a cada bot por separado (basta con un bot)",
+   "voraussetzungen": [],
+   "alternative_zu": null,
+   "grundregeln_bezug": {
+    "art": "teil",
+    "bausteine": [
+     "grundregeln-sparen-kern"
+    ]
+   },
+   "an_wen": "a cada bot que informa, por separado",
+   "band": 2,
+   "quelle": "Volumen 2, apartado 9.2 Bloque 1: la línea de ahorro al final de cada tarea; instrucción 9.5",
+   "wann": "Cuando cada informe debe llevar al final una línea de ahorro con una sugerencia de mejora (instrucción 9.5, apartado 9.2).",
+   "url": "https://daholl92.github.io/grok-bot-guia-instrucciones/bausteine/messen/b2-k9-2.md",
+   "anker": "https://daholl92.github.io/grok-bot-guia-instrucciones/#b2-k9-2"
+  },
+  {
+   "id": "b2-k8-3",
+   "titel": "Una comprobación cruzada antes de la siguiente medida de ahorro",
+   "kategorie": "qualitaet",
+   "art": "pruefung",
+   "paket": "mittel",
+   "reihenfolge_im_paket": 25,
+   "pakete": [
+    "mittel",
+    "vollumfaenglich"
+   ],
+   "nutzen": [
+    "calidad"
+   ],
+   "aufwand": "medio",
+   "risiko": "bajo",
+   "aendert": "hace revisar o probar, no cambia nada de lo existente",
+   "bots": "sirve también con un solo bot",
+   "voraussetzungen": [],
+   "alternative_zu": null,
+   "grundregeln_bezug": null,
+   "an_wen": "al bot que normalmente hace la tarea",
+   "band": 2,
+   "quelle": "Volumen 2, apartado 8.6 La comprobación cruzada",
+   "wann": "Cuando quieres probar primero una medida de ahorro en un caso conocido (apartado 8.6).",
+   "url": "https://daholl92.github.io/grok-bot-guia-instrucciones/bausteine/qualitaet/b2-k8-3.md",
+   "anker": "https://daholl92.github.io/grok-bot-guia-instrucciones/#b2-k8-3"
+  },
+  {
+   "id": "b2-k2-3",
+   "titel": "Monta el protocolo común",
+   "kategorie": "team",
+   "art": "skript",
+   "paket": "mittel",
+   "reihenfolge_im_paket": 26,
+   "pakete": [
+    "mittel",
+    "vollumfaenglich"
+   ],
+   "nutzen": [
+    "ahorro"
+   ],
+   "aufwand": "grande",
+   "risiko": "medio",
+   "aendert": "construye un pequeño script y prepara archivos",
+   "bots": "tiene sentido solo con varios bots",
+   "voraussetzungen": [],
+   "alternative_zu": null,
+   "grundregeln_bezug": null,
+   "an_wen": "a tu bot principal",
+   "band": 2,
+   "quelle": "Volumen 2, apartado 2.6 Mantener al mínimo la comunicación entre bots",
+   "wann": "Cuando varios bots se avisan entre sí y deben usar el protocolo común, un archivo de texto compartido por área, en lugar de muchos mensajes sueltos. Solo compensa con varios bots (apartado 2.6).",
+   "url": "https://daholl92.github.io/grok-bot-guia-instrucciones/bausteine/team/b2-k2-3.md",
+   "anker": "https://daholl92.github.io/grok-bot-guia-instrucciones/#b2-k2-3"
+  },
+  {
+   "id": "b2-k2-8",
+   "titel": "Los bots especializados escriben en el protocolo común",
+   "kategorie": "team",
+   "art": "regel",
+   "paket": "mittel",
+   "reihenfolge_im_paket": 27,
+   "pakete": [
+    "mittel",
+    "vollumfaenglich"
+   ],
+   "nutzen": [
+    "ahorro"
+   ],
+   "aufwand": "medio",
+   "risiko": "bajo a medio",
+   "aendert": "añade una regla al perfil o a las normas de la casa",
+   "bots": "tiene sentido solo con varios bots",
+   "voraussetzungen": [
+    "b2-k2-3"
+   ],
+   "alternative_zu": null,
+   "grundregeln_bezug": null,
+   "an_wen": "a cada bot especializado por separado, o al bot principal con la petición de transmitirlo a los bots especializados",
+   "band": 2,
+   "quelle": "Volumen 2, apartado 2.6 Mantener al mínimo la comunicación entre bots",
+   "wann": "Cuando los bots especializados deben escribir en el protocolo común. Ejecuta primero la instrucción «Configura el protocolo común», si aún no se ha hecho (apartado 2.6).",
+   "url": "https://daholl92.github.io/grok-bot-guia-instrucciones/bausteine/team/b2-k2-8.md",
+   "anker": "https://daholl92.github.io/grok-bot-guia-instrucciones/#b2-k2-8"
+  },
+  {
+   "id": "b2-k6-3",
+   "titel": "Calcula si una herramienta compensa",
+   "kategorie": "werkzeuge",
+   "art": "bericht",
+   "paket": "vollumfaenglich",
+   "reihenfolge_im_paket": 1,
+   "pakete": [
+    "vollumfaenglich"
+   ],
+   "nutzen": [
+    "ahorro"
+   ],
+   "aufwand": "medio",
+   "risiko": "bajo",
+   "aendert": "solo lee e informa, no cambia nada",
+   "bots": "sirve también con un solo bot",
+   "voraussetzungen": [],
+   "alternative_zu": null,
+   "grundregeln_bezug": null,
+   "an_wen": "a tu bot principal",
+   "band": 2,
+   "quelle": "Volumen 2, apartado 6.6 ¿Compensa una herramienta? El punto de equilibrio",
+   "wann": "Cuando quieres saber si compensa una herramienta pequeña para una tarea recurrente, en lugar de hacerla leyendo (apartado 6.6).",
+   "url": "https://daholl92.github.io/grok-bot-guia-instrucciones/bausteine/werkzeuge/b2-k6-3.md",
+   "anker": "https://daholl92.github.io/grok-bot-guia-instrucciones/#b2-k6-3"
+  },
+  {
+   "id": "b2-k9-6",
+   "titel": "Revisar la descripción de una herramienta, solo propuesta",
+   "kategorie": "selbstverbesserung",
+   "art": "bericht",
+   "paket": "vollumfaenglich",
+   "reihenfolge_im_paket": 2,
+   "pakete": [
+    "vollumfaenglich"
+   ],
+   "nutzen": [
+    "ahorro"
+   ],
+   "aufwand": "medio",
+   "risiko": "bajo",
+   "aendert": "solo lee e informa, no cambia nada",
+   "bots": "sirve también con un solo bot",
+   "voraussetzungen": [],
+   "alternative_zu": null,
+   "grundregeln_bezug": null,
+   "an_wen": "al bot que usa la herramienta",
+   "band": 2,
+   "quelle": "Volumen 2, apartado 9.1 Bots que trabajan en sí mismos; instrucción 9.1",
+   "wann": "Cuando un bot que usa a menudo una herramienta debe proponer una descripción más breve y con menos errores (instrucción 9.1, apartado 9.1).",
+   "url": "https://daholl92.github.io/grok-bot-guia-instrucciones/bausteine/selbstverbesserung/b2-k9-6.md",
+   "anker": "https://daholl92.github.io/grok-bot-guia-instrucciones/#b2-k9-6"
+  },
+  {
+   "id": "b2-k9-7",
+   "titel": "Revisión de rutinas, solo informar",
+   "kategorie": "selbstverbesserung",
+   "art": "bericht",
+   "paket": "vollumfaenglich",
+   "reihenfolge_im_paket": 3,
+   "pakete": [
+    "vollumfaenglich"
+   ],
+   "nutzen": [
+    "ahorro"
+   ],
+   "aufwand": "pequeño",
+   "risiko": "bajo",
+   "aendert": "solo lee e informa, no cambia nada",
+   "bots": "sirve también con un solo bot",
+   "voraussetzungen": [],
+   "alternative_zu": "b2-k5-1",
+   "grundregeln_bezug": null,
+   "an_wen": "a tu bot principal",
+   "band": 2,
+   "quelle": "Volumen 2, apartado 9.1 Bots que trabajan en sí mismos; instrucción 9.2",
+   "wann": "Cuando quieres comprobar una vez qué rutinas se ejecutan demasiado a menudo o sin utilidad (instrucción 9.2, apartado 9.1).",
+   "url": "https://daholl92.github.io/grok-bot-guia-instrucciones/bausteine/selbstverbesserung/b2-k9-7.md",
+   "anker": "https://daholl92.github.io/grok-bot-guia-instrucciones/#b2-k9-7"
+  },
+  {
+   "id": "b2-k9-9",
+   "titel": "Auditoría de solo lectura, solo informar",
+   "kategorie": "selbstverbesserung",
+   "art": "bericht",
+   "paket": "vollumfaenglich",
+   "reihenfolge_im_paket": 4,
+   "pakete": [
+    "vollumfaenglich"
+   ],
+   "nutzen": [
+    "visión de conjunto",
+    "ahorro"
+   ],
+   "aufwand": "medio",
+   "risiko": "bajo",
+   "aendert": "solo lee e informa, no cambia nada",
+   "bots": "sirve también con un solo bot",
+   "voraussetzungen": [],
+   "alternative_zu": null,
+   "grundregeln_bezug": null,
+   "an_wen": "a tu bot principal",
+   "band": 2,
+   "quelle": "Volumen 2, apartado 9.1 Bots que trabajan en sí mismos; instrucción 9.4",
+   "wann": "Cuando quieres que tu bot principal revise una vez todo tu sistema sin cambiar nada (instrucción 9.4, apartado 9.1).",
+   "url": "https://daholl92.github.io/grok-bot-guia-instrucciones/bausteine/selbstverbesserung/b2-k9-9.md",
+   "anker": "https://daholl92.github.io/grok-bot-guia-instrucciones/#b2-k9-9"
+  },
+  {
+   "id": "b1-k5-1",
+   "titel": "Perfil modelo: coordinador",
+   "kategorie": "team",
+   "art": "profil",
+   "paket": "vollumfaenglich",
+   "reihenfolge_im_paket": 5,
+   "pakete": [
+    "vollumfaenglich"
+   ],
+   "nutzen": [
+    "eficiencia"
+   ],
+   "aufwand": "medio",
+   "risiko": "medio",
+   "aendert": "crea o modifica un perfil de bot",
+   "bots": "tiene sentido solo con varios bots",
+   "voraussetzungen": [],
+   "alternative_zu": null,
+   "grundregeln_bezug": null,
+   "an_wen": "",
+   "band": 1,
+   "quelle": "Volumen 1, ¿Y tú?",
+   "wann": "Cuando tienes un equipo de varios bots y uno de ellos debe recibir y repartir los encargos (capítulo 5).",
+   "url": "https://daholl92.github.io/grok-bot-guia-instrucciones/bausteine/team/b1-k5-1.md",
+   "anker": "https://daholl92.github.io/grok-bot-guia-instrucciones/#b1-k5-1"
+  },
+  {
+   "id": "b1-k5-5",
+   "titel": "Modelo: reglas estrictas de versiones y bloqueos (memoria compartida)",
+   "kategorie": "team",
+   "art": "regel",
+   "paket": "vollumfaenglich",
+   "reihenfolge_im_paket": 6,
+   "pakete": [
+    "vollumfaenglich"
+   ],
+   "nutzen": [
+    "calidad"
+   ],
+   "aufwand": "pequeño",
+   "risiko": "bajo a medio",
+   "aendert": "añade una regla al perfil o a las normas de la casa",
+   "bots": "tiene sentido solo con varios bots",
+   "voraussetzungen": [],
+   "alternative_zu": null,
+   "grundregeln_bezug": {
+    "art": "teil",
+    "bausteine": [
+     "grundregeln-sicherheit"
+    ]
+   },
+   "an_wen": "",
+   "band": 1,
+   "quelle": "Volumen 1, el bloqueo",
+   "wann": "Cuando varios bots trabajan en los mismos archivos y no deben estorbarse (apartado «El bloqueo», capítulo 5).",
+   "url": "https://daholl92.github.io/grok-bot-guia-instrucciones/bausteine/team/b1-k5-5.md",
+   "anker": "https://daholl92.github.io/grok-bot-guia-instrucciones/#b1-k5-5"
+  },
+  {
+   "id": "b1-k5-6",
+   "titel": "Modelo: encargo de revisión en el perfil del bot líder",
+   "kategorie": "qualitaet",
+   "art": "regel",
+   "paket": "vollumfaenglich",
+   "reihenfolge_im_paket": 7,
+   "pakete": [
+    "vollumfaenglich"
+   ],
+   "nutzen": [
+    "calidad"
+   ],
+   "aufwand": "medio",
+   "risiko": "bajo a medio",
+   "aendert": "añade una regla al perfil o a las normas de la casa",
+   "bots": "tiene sentido solo con varios bots",
+   "voraussetzungen": [],
+   "alternative_zu": null,
+   "grundregeln_bezug": null,
+   "an_wen": "",
+   "band": 1,
+   "quelle": "Volumen 1, 5.6 Control de calidad por el bot líder",
+   "wann": "Cuando un bot líder debe revisar primero los avisos de «terminado» de sus subbots antes de pasarlos (apartado 5.6).",
+   "url": "https://daholl92.github.io/grok-bot-guia-instrucciones/bausteine/qualitaet/b1-k5-6.md",
+   "anker": "https://daholl92.github.io/grok-bot-guia-instrucciones/#b1-k5-6"
+  },
+  {
+   "id": "b1-k6-3",
+   "titel": "Descripción modelo: guardián de reglas",
+   "kategorie": "profile",
+   "art": "profil",
+   "paket": "vollumfaenglich",
+   "reihenfolge_im_paket": 8,
+   "pakete": [
+    "vollumfaenglich"
+   ],
+   "nutzen": [
+    "calidad"
+   ],
+   "aufwand": "medio",
+   "risiko": "medio",
+   "aendert": "crea o modifica un perfil de bot",
+   "bots": "tiene sentido solo con varios bots",
+   "voraussetzungen": [],
+   "alternative_zu": null,
+   "grundregeln_bezug": null,
+   "an_wen": "",
+   "band": 1,
+   "quelle": "Volumen 1, 6.5 La revisión de reglas",
+   "wann": "Cuando un bot debe comparar las reglas de tus otros bots y avisar de contradicciones (apartado 6.5).",
+   "url": "https://daholl92.github.io/grok-bot-guia-instrucciones/bausteine/profile/b1-k6-3.md",
+   "anker": "https://daholl92.github.io/grok-bot-guia-instrucciones/#b1-k6-3"
+  },
+  {
+   "id": "b1-k7-2",
+   "titel": "Modelo: encargar una herramienta",
+   "kategorie": "werkzeuge",
+   "art": "vorlage",
+   "paket": "vollumfaenglich",
+   "reihenfolge_im_paket": 9,
+   "pakete": [
+    "vollumfaenglich"
+   ],
+   "nutzen": [
+    "eficiencia"
+   ],
+   "aufwand": "medio",
+   "risiko": "bajo",
+   "aendert": "crea una plantilla o un perfil",
+   "bots": "sirve también con un solo bot",
+   "voraussetzungen": [],
+   "alternative_zu": null,
+   "grundregeln_bezug": {
+    "art": "teil",
+    "bausteine": [
+     "grundregeln-sparen-ausbau"
+    ]
+   },
+   "an_wen": "",
+   "band": 1,
+   "quelle": "Volumen 1, 7.4 Los bots se fabrican sus propias herramientas",
+   "wann": "Cuando un bot debe construirse su propia herramienta pequeña (apartado 7.4).",
+   "url": "https://daholl92.github.io/grok-bot-guia-instrucciones/bausteine/werkzeuge/b1-k7-2.md",
+   "anker": "https://daholl92.github.io/grok-bot-guia-instrucciones/#b1-k7-2"
+  },
+  {
+   "id": "b1-k7-3",
+   "titel": "Modelo: periodo de prueba como norma de la casa",
+   "kategorie": "werkzeuge",
+   "art": "regel",
+   "paket": "vollumfaenglich",
+   "reihenfolge_im_paket": 10,
+   "pakete": [
+    "vollumfaenglich"
+   ],
+   "nutzen": [
+    "calidad"
+   ],
+   "aufwand": "pequeño",
+   "risiko": "bajo a medio",
+   "aendert": "añade una regla al perfil o a las normas de la casa",
+   "bots": "sirve también con un solo bot",
+   "voraussetzungen": [],
+   "alternative_zu": null,
+   "grundregeln_bezug": null,
+   "an_wen": "",
+   "band": 1,
+   "quelle": "Volumen 1, 7.5 El periodo de prueba",
+   "wann": "Cuando las herramientas nuevas solo deben considerarse fiables después de un periodo de prueba (apartado 7.5).",
+   "url": "https://daholl92.github.io/grok-bot-guia-instrucciones/bausteine/werkzeuge/b1-k7-3.md",
+   "anker": "https://daholl92.github.io/grok-bot-guia-instrucciones/#b1-k7-3"
+  },
+  {
+   "id": "b1-k8-4",
+   "titel": "Plantilla: marcar las dudas",
+   "kategorie": "qualitaet",
+   "art": "regel",
+   "paket": "vollumfaenglich",
+   "reihenfolge_im_paket": 11,
+   "pakete": [
+    "vollumfaenglich"
+   ],
+   "nutzen": [
+    "calidad"
+   ],
+   "aufwand": "pequeño",
+   "risiko": "bajo a medio",
+   "aendert": "añade una regla al perfil o a las normas de la casa",
+   "bots": "sirve también con un solo bot",
+   "voraussetzungen": [],
+   "alternative_zu": null,
+   "grundregeln_bezug": null,
+   "an_wen": "",
+   "band": 1,
+   "quelle": "Volumen 1, cómo incorporarlo",
+   "wann": "Cuando el bot debe seguir trabajando aunque tenga dudas, pero marcando el punto (capítulo 8).",
+   "url": "https://daholl92.github.io/grok-bot-guia-instrucciones/bausteine/qualitaet/b1-k8-4.md",
+   "anker": "https://daholl92.github.io/grok-bot-guia-instrucciones/#b1-k8-4"
+  },
+  {
+   "id": "b1-k10-1",
+   "titel": "Plantilla: lista de tareas en el perfil del asistente principal",
+   "kategorie": "auftraege",
+   "art": "profil",
+   "paket": "vollumfaenglich",
+   "reihenfolge_im_paket": 12,
+   "pakete": [
+    "vollumfaenglich"
+   ],
+   "nutzen": [
+    "visión de conjunto"
+   ],
+   "aufwand": "medio",
+   "risiko": "medio",
+   "aendert": "crea o modifica un perfil de bot",
+   "bots": "tiene sentido solo con varios bots",
+   "voraussetzungen": [],
+   "alternative_zu": null,
+   "grundregeln_bezug": null,
+   "an_wen": "",
+   "band": 1,
+   "quelle": "Volumen 1, 10.1 La lista de tareas",
+   "wann": "Cuando tu asistente principal debe llevar una lista de todos los encargos en curso (apartado 10.1).",
+   "url": "https://daholl92.github.io/grok-bot-guia-instrucciones/bausteine/auftraege/b1-k10-1.md",
+   "anker": "https://daholl92.github.io/grok-bot-guia-instrucciones/#b1-k10-1"
+  },
+  {
+   "id": "b1-k10-2",
+   "titel": "Plantilla: tarjeta de tareas",
+   "kategorie": "auftraege",
+   "art": "vorlage",
+   "paket": "vollumfaenglich",
+   "reihenfolge_im_paket": 13,
+   "pakete": [
+    "vollumfaenglich"
+   ],
+   "nutzen": [
+    "visión de conjunto"
+   ],
+   "aufwand": "medio",
+   "risiko": "bajo",
+   "aendert": "crea una plantilla o un perfil",
+   "bots": "tiene sentido solo con varios bots",
+   "voraussetzungen": [],
+   "alternative_zu": null,
+   "grundregeln_bezug": null,
+   "an_wen": "",
+   "band": 1,
+   "quelle": "Volumen 1, 10.2 La tarjeta de tareas",
+   "wann": "Cuando quieres ver el estado como una pequeña tarjeta de imagen en lugar de en frases (apartado 10.2).",
+   "url": "https://daholl92.github.io/grok-bot-guia-instrucciones/bausteine/auftraege/b1-k10-2.md",
+   "anker": "https://daholl92.github.io/grok-bot-guia-instrucciones/#b1-k10-2"
+  },
+  {
+   "id": "b1-k11-2",
+   "titel": "Plantilla: un correo se convierte en encargo",
+   "kategorie": "praxis",
+   "art": "regel",
+   "paket": "vollumfaenglich",
+   "reihenfolge_im_paket": 14,
+   "pakete": [
+    "vollumfaenglich"
+   ],
+   "nutzen": [
+    "eficiencia"
+   ],
+   "aufwand": "medio",
+   "risiko": "bajo a medio",
+   "aendert": "añade una regla al perfil o a las normas de la casa",
+   "bots": "sirve también con un solo bot",
+   "voraussetzungen": [],
+   "alternative_zu": null,
+   "grundregeln_bezug": null,
+   "an_wen": "",
+   "band": 1,
+   "quelle": "Volumen 1, 11.3 Trabajo, no solo una respuesta",
+   "wann": "Cuando un correo entrante debe convertirse en un encargo para tu asistente principal (apartado 11.3).",
+   "url": "https://daholl92.github.io/grok-bot-guia-instrucciones/bausteine/praxis/b1-k11-2.md",
+   "anker": "https://daholl92.github.io/grok-bot-guia-instrucciones/#b1-k11-2"
+  },
+  {
+   "id": "b1-k11-3",
+   "titel": "Plantilla: recordar compromisos",
+   "kategorie": "praxis",
+   "art": "regel",
+   "paket": "vollumfaenglich",
+   "reihenfolge_im_paket": 15,
+   "pakete": [
+    "vollumfaenglich"
+   ],
+   "nutzen": [
+    "calidad"
+   ],
+   "aufwand": "pequeño",
+   "risiko": "bajo a medio",
+   "aendert": "añade una regla al perfil o a las normas de la casa",
+   "bots": "sirve también con un solo bot",
+   "voraussetzungen": [],
+   "alternative_zu": null,
+   "grundregeln_bezug": null,
+   "an_wen": "",
+   "band": 1,
+   "quelle": "Volumen 1, 11.5 Recordar compromisos y reclamar",
+   "wann": "Cuando el Bot de Correo debe recordar los compromisos con fecha y reclamarlos a tiempo (apartado 11.5).",
+   "url": "https://daholl92.github.io/grok-bot-guia-instrucciones/bausteine/praxis/b1-k11-3.md",
+   "anker": "https://daholl92.github.io/grok-bot-guia-instrucciones/#b1-k11-3"
+  },
+  {
+   "id": "b1-k13-1",
+   "titel": "Plantilla: la bitácora como norma de la casa",
+   "kategorie": "qualitaet",
+   "art": "regel",
+   "paket": "vollumfaenglich",
+   "reihenfolge_im_paket": 16,
+   "pakete": [
+    "vollumfaenglich"
+   ],
+   "nutzen": [
+    "calidad"
+   ],
+   "aufwand": "pequeño",
+   "risiko": "bajo a medio",
+   "aendert": "añade una regla al perfil o a las normas de la casa",
+   "bots": "sirve también con un solo bot",
+   "voraussetzungen": [],
+   "alternative_zu": null,
+   "grundregeln_bezug": null,
+   "an_wen": "",
+   "band": 1,
+   "quelle": "Volumen 1, 13.2 Cuando un bot se queda colgado",
+   "wann": "Cuando quieres poder reconstruir los bloqueos: el bot registra los pasos arriesgados con inicio y final (apartado 13.2).",
+   "url": "https://daholl92.github.io/grok-bot-guia-instrucciones/bausteine/qualitaet/b1-k13-1.md",
+   "anker": "https://daholl92.github.io/grok-bot-guia-instrucciones/#b1-k13-1"
+  },
+  {
+   "id": "b1-k14-1",
+   "titel": "Plantilla: objetivo y criterios para un bucle de aprendizaje",
+   "kategorie": "selbstverbesserung",
+   "art": "regel",
+   "paket": "vollumfaenglich",
+   "reihenfolge_im_paket": 17,
+   "pakete": [
+    "vollumfaenglich"
+   ],
+   "nutzen": [
+    "calidad"
+   ],
+   "aufwand": "medio",
+   "risiko": "bajo a medio",
+   "aendert": "añade una regla al perfil o a las normas de la casa",
+   "bots": "sirve también con un solo bot",
+   "voraussetzungen": [],
+   "alternative_zu": null,
+   "grundregeln_bezug": null,
+   "an_wen": "",
+   "band": 1,
+   "quelle": "Volumen 1, 14.3 Criterios: qué se puede optimizar y qué no",
+   "wann": "Cuando el bot debe aprender de tus correcciones y tú fijas para ello el objetivo y los límites (apartado 14.3).",
+   "url": "https://daholl92.github.io/grok-bot-guia-instrucciones/bausteine/selbstverbesserung/b1-k14-1.md",
+   "anker": "https://daholl92.github.io/grok-bot-guia-instrucciones/#b1-k14-1"
+  },
+  {
+   "id": "b1-k15-1",
+   "titel": "Plantilla: arranque en un chat de grupo",
+   "kategorie": "team",
+   "art": "vorlage",
+   "paket": "vollumfaenglich",
+   "reihenfolge_im_paket": 18,
+   "pakete": [
+    "vollumfaenglich"
+   ],
+   "nutzen": [
+    "eficiencia"
+   ],
+   "aufwand": "pequeño",
+   "risiko": "bajo",
+   "aendert": "crea una plantilla o un perfil",
+   "bots": "tiene sentido solo con varios bots",
+   "voraussetzungen": [],
+   "alternative_zu": null,
+   "grundregeln_bezug": {
+    "art": "teil",
+    "bausteine": [
+     "grundregeln-sicherheit"
+    ]
+   },
+   "an_wen": "",
+   "band": 1,
+   "quelle": "Volumen 1, 15.2 Chats de grupo",
+   "wann": "Cuando varios bots deben trabajar juntos en un chat de grupo (apartado 15.2).",
+   "url": "https://daholl92.github.io/grok-bot-guia-instrucciones/bausteine/team/b1-k15-1.md",
+   "anker": "https://daholl92.github.io/grok-bot-guia-instrucciones/#b1-k15-1"
+  },
+  {
+   "id": "b1-k17-1",
+   "titel": "Plantilla: plano con el asistente principal",
+   "kategorie": "selbstverbesserung",
+   "art": "vorlage",
+   "paket": "vollumfaenglich",
+   "reihenfolge_im_paket": 19,
+   "pakete": [
+    "vollumfaenglich"
+   ],
+   "nutzen": [
+    "eficiencia"
+   ],
+   "aufwand": "medio",
+   "risiko": "bajo",
+   "aendert": "crea una plantilla o un perfil",
+   "bots": "tiene sentido solo con varios bots",
+   "voraussetzungen": [],
+   "alternative_zu": null,
+   "grundregeln_bezug": null,
+   "an_wen": "",
+   "band": 1,
+   "quelle": "Volumen 1, 17.6 Lo que se repite en todas partes",
+   "wann": "Cuando quieres diseñar con el asistente principal un sistema de bots para tu propio ámbito (apartado 17.6).",
+   "url": "https://daholl92.github.io/grok-bot-guia-instrucciones/bausteine/selbstverbesserung/b1-k17-1.md",
+   "anker": "https://daholl92.github.io/grok-bot-guia-instrucciones/#b1-k17-1"
+  },
+  {
+   "id": "b1-anhang-1",
+   "titel": "Plantilla 1: encargo con cinco piezas (capítulo 4)",
+   "kategorie": "auftraege",
+   "art": "vorlage",
+   "paket": "vollumfaenglich",
+   "reihenfolge_im_paket": 20,
+   "pakete": [
+    "vollumfaenglich"
+   ],
+   "nutzen": [
+    "ahorro",
+    "calidad",
+    "eficiencia"
+   ],
+   "aufwand": "pequeño",
+   "risiko": "bajo",
+   "aendert": "crea una plantilla o un perfil",
+   "bots": "sirve también con un solo bot",
+   "voraussetzungen": [],
+   "alternative_zu": "b2-k4-2",
+   "grundregeln_bezug": null,
+   "an_wen": "",
+   "band": 1,
+   "quelle": "Volumen 1, apéndice",
+   "wann": "Cuando escribes un encargo con las cinco piezas objetivo, contexto, límites, criterio de éxito y aviso (capítulo 4).",
+   "url": "https://daholl92.github.io/grok-bot-guia-instrucciones/bausteine/auftraege/b1-anhang-1.md",
+   "anker": "https://daholl92.github.io/grok-bot-guia-instrucciones/#b1-anhang-1"
+  },
+  {
+   "id": "b1-anhang-4",
+   "titel": "Plantilla 4: obligación de aviso (capítulo 5)",
+   "kategorie": "team",
+   "art": "vorlage",
+   "paket": "vollumfaenglich",
+   "reihenfolge_im_paket": 21,
+   "pakete": [
+    "vollumfaenglich"
+   ],
+   "nutzen": [
+    "calidad"
+   ],
+   "aufwand": "medio",
+   "risiko": "bajo",
+   "aendert": "crea una plantilla o un perfil",
+   "bots": "tiene sentido solo con varios bots",
+   "voraussetzungen": [],
+   "alternative_zu": "b2-k2-3",
+   "grundregeln_bezug": null,
+   "an_wen": "",
+   "band": 1,
+   "quelle": "Volumen 1, apéndice",
+   "wann": "Cuando todos los bots deben avisar al empezar y al terminar un encargo (capítulo 5). El volumen 2 muestra una vía más ahorradora para equipos grandes.",
+   "url": "https://daholl92.github.io/grok-bot-guia-instrucciones/bausteine/team/b1-anhang-4.md",
+   "anker": "https://daholl92.github.io/grok-bot-guia-instrucciones/#b1-anhang-4"
+  },
+  {
+   "id": "b1-anhang-5",
+   "titel": "Plantilla 5: entrega (capítulo 5)",
+   "kategorie": "auftraege",
+   "art": "vorlage",
+   "paket": "vollumfaenglich",
+   "reihenfolge_im_paket": 22,
+   "pakete": [
+    "vollumfaenglich"
+   ],
+   "nutzen": [
+    "calidad"
+   ],
+   "aufwand": "pequeño",
+   "risiko": "bajo",
+   "aendert": "crea una plantilla o un perfil",
+   "bots": "tiene sentido solo con varios bots",
+   "voraussetzungen": [],
+   "alternative_zu": "b2-k3-4",
+   "grundregeln_bezug": null,
+   "an_wen": "",
+   "band": 1,
+   "quelle": "Volumen 1, apéndice",
+   "wann": "Cuando un bot entrega trabajo a otro bot (capítulo 5).",
+   "url": "https://daholl92.github.io/grok-bot-guia-instrucciones/bausteine/auftraege/b1-anhang-5.md",
+   "anker": "https://daholl92.github.io/grok-bot-guia-instrucciones/#b1-anhang-5"
+  },
+  {
+   "id": "b1-anhang-6",
+   "titel": "Plantilla 6: segundo lector (capítulo 8)",
+   "kategorie": "qualitaet",
+   "art": "vorlage",
+   "paket": "vollumfaenglich",
+   "reihenfolge_im_paket": 23,
+   "pakete": [
+    "vollumfaenglich"
+   ],
+   "nutzen": [
+    "calidad"
+   ],
+   "aufwand": "medio",
+   "risiko": "bajo",
+   "aendert": "crea una plantilla o un perfil",
+   "bots": "tiene sentido solo con varios bots",
+   "voraussetzungen": [],
+   "alternative_zu": null,
+   "grundregeln_bezug": null,
+   "an_wen": "",
+   "band": 1,
+   "quelle": "Volumen 1, apéndice",
+   "wann": "Cuando usas un segundo lector que revisa los informes de forma independiente (capítulo 8).",
+   "url": "https://daholl92.github.io/grok-bot-guia-instrucciones/bausteine/qualitaet/b1-anhang-6.md",
+   "anker": "https://daholl92.github.io/grok-bot-guia-instrucciones/#b1-anhang-6"
+  },
+  {
+   "id": "b1-anhang-8",
+   "titel": "Plantilla 8: registro de tiempos (capítulo 10)",
+   "kategorie": "messen",
+   "art": "regel",
+   "paket": "vollumfaenglich",
+   "reihenfolge_im_paket": 24,
+   "pakete": [
+    "vollumfaenglich"
+   ],
+   "nutzen": [
+    "visión de conjunto"
+   ],
+   "aufwand": "pequeño",
+   "risiko": "bajo a medio",
+   "aendert": "añade una regla al perfil o a las normas de la casa",
+   "bots": "sirve también con un solo bot",
+   "voraussetzungen": [],
+   "alternative_zu": "b2-k1-3",
+   "grundregeln_bezug": null,
+   "an_wen": "",
+   "band": 1,
+   "quelle": "Volumen 1, apéndice",
+   "wann": "Cuando tu bot debe comparar las estimaciones de tiempo con los tiempos reales (capítulo 10).",
+   "url": "https://daholl92.github.io/grok-bot-guia-instrucciones/bausteine/messen/b1-anhang-8.md",
+   "anker": "https://daholl92.github.io/grok-bot-guia-instrucciones/#b1-anhang-8"
+  },
+  {
+   "id": "b1-anhang-9",
+   "titel": "Plantilla 9: Bot de Correo (capítulo 11)",
+   "kategorie": "praxis",
+   "art": "vorlage",
+   "paket": "vollumfaenglich",
+   "reihenfolge_im_paket": 25,
+   "pakete": [
+    "vollumfaenglich"
+   ],
+   "nutzen": [
+    "eficiencia"
+   ],
+   "aufwand": "medio",
+   "risiko": "bajo",
+   "aendert": "crea una plantilla o un perfil",
+   "bots": "sirve también con un solo bot",
+   "voraussetzungen": [],
+   "alternative_zu": null,
+   "grundregeln_bezug": null,
+   "an_wen": "",
+   "band": 1,
+   "quelle": "Volumen 1, apéndice",
+   "wann": "Cuando un bot debe clasificar tus correos y preparar las respuestas solo como borrador (capítulo 11).",
+   "url": "https://daholl92.github.io/grok-bot-guia-instrucciones/bausteine/praxis/b1-anhang-9.md",
+   "anker": "https://daholl92.github.io/grok-bot-guia-instrucciones/#b1-anhang-9"
+  },
+  {
+   "id": "b1-anhang-10",
+   "titel": "Plantilla 10: registro de incidencias (capítulo 13)",
+   "kategorie": "lernen",
+   "art": "vorlage",
+   "paket": "vollumfaenglich",
+   "reihenfolge_im_paket": 26,
+   "pakete": [
+    "vollumfaenglich"
+   ],
+   "nutzen": [
+    "calidad"
+   ],
+   "aufwand": "pequeño",
+   "risiko": "bajo",
+   "aendert": "crea una plantilla o un perfil",
+   "bots": "sirve también con un solo bot",
+   "voraussetzungen": [],
+   "alternative_zu": null,
+   "grundregeln_bezug": null,
+   "an_wen": "",
+   "band": 1,
+   "quelle": "Volumen 1, apéndice",
+   "wann": "Cuando empiezas un registro de incidencias (capítulo 13).",
+   "url": "https://daholl92.github.io/grok-bot-guia-instrucciones/bausteine/lernen/b1-anhang-10.md",
+   "anker": "https://daholl92.github.io/grok-bot-guia-instrucciones/#b1-anhang-10"
+  },
+  {
+   "id": "b1-anhang-11",
+   "titel": "Plantilla 11: comparación de antes y después (capítulo 14)",
+   "kategorie": "selbstverbesserung",
+   "art": "vorlage",
+   "paket": "vollumfaenglich",
+   "reihenfolge_im_paket": 27,
+   "pakete": [
+    "vollumfaenglich"
+   ],
+   "nutzen": [
+    "calidad"
+   ],
+   "aufwand": "medio",
+   "risiko": "bajo",
+   "aendert": "crea una plantilla o un perfil",
+   "bots": "sirve también con un solo bot",
+   "voraussetzungen": [],
+   "alternative_zu": null,
+   "grundregeln_bezug": null,
+   "an_wen": "",
+   "band": 1,
+   "quelle": "Volumen 1, apéndice",
+   "wann": "Cuando el bot debe comparar tu revisión con su versión y deducir reglas (capítulo 14).",
+   "url": "https://daholl92.github.io/grok-bot-guia-instrucciones/bausteine/selbstverbesserung/b1-anhang-11.md",
+   "anker": "https://daholl92.github.io/grok-bot-guia-instrucciones/#b1-anhang-11"
+  },
+  {
+   "id": "b2-k2-7",
+   "titel": "Ordena tus chats de grupo",
+   "kategorie": "team",
+   "art": "regel",
+   "paket": "vollumfaenglich",
+   "reihenfolge_im_paket": 28,
+   "pakete": [
+    "vollumfaenglich"
+   ],
+   "nutzen": [
+    "ahorro"
+   ],
+   "aufwand": "pequeño",
+   "risiko": "bajo a medio",
+   "aendert": "añade una regla al perfil o a las normas de la casa",
+   "bots": "tiene sentido solo con varios bots",
+   "voraussetzungen": [],
+   "alternative_zu": null,
+   "grundregeln_bezug": null,
+   "an_wen": "a la sala de grupo",
+   "band": 2,
+   "quelle": "Volumen 2, apartado 2.7 Salas de grupo",
+   "wann": "Cuando en tus salas de grupo responden demasiados bots a la vez (apartado 2.7).",
+   "url": "https://daholl92.github.io/grok-bot-guia-instrucciones/bausteine/team/b2-k2-7.md",
+   "anker": "https://daholl92.github.io/grok-bot-guia-instrucciones/#b2-k2-7"
+  },
+  {
+   "id": "b1-k4-5",
+   "titel": "Encargo de prueba modelo",
+   "kategorie": "qualitaet",
+   "art": "pruefung",
+   "paket": "vollumfaenglich",
+   "reihenfolge_im_paket": 29,
+   "pakete": [
+    "vollumfaenglich"
+   ],
+   "nutzen": [
+    "calidad"
+   ],
+   "aufwand": "medio",
+   "risiko": "bajo",
+   "aendert": "hace revisar o probar, no cambia nada de lo existente",
+   "bots": "sirve también con un solo bot",
+   "voraussetzungen": [],
+   "alternative_zu": null,
+   "grundregeln_bezug": null,
+   "an_wen": "",
+   "band": 1,
+   "quelle": "Volumen 1, 4.4 Las primeras pruebas",
+   "wann": "Cuando quieres poner a prueba a tu bot con errores introducidos a propósito (apartado 4.4).",
+   "url": "https://daholl92.github.io/grok-bot-guia-instrucciones/bausteine/qualitaet/b1-k4-5.md",
+   "anker": "https://daholl92.github.io/grok-bot-guia-instrucciones/#b1-k4-5"
+  },
+  {
+   "id": "b1-k8-1",
+   "titel": "Plantilla: comprobación por captura para el control de salida",
+   "kategorie": "qualitaet",
+   "art": "pruefung",
+   "paket": "vollumfaenglich",
+   "reihenfolge_im_paket": 30,
+   "pakete": [
+    "vollumfaenglich"
+   ],
+   "nutzen": [
+    "calidad"
+   ],
+   "aufwand": "medio",
+   "risiko": "bajo",
+   "aendert": "hace revisar o probar, no cambia nada de lo existente",
+   "bots": "sirve también con un solo bot",
+   "voraussetzungen": [],
+   "alternative_zu": null,
+   "grundregeln_bezug": null,
+   "an_wen": "",
+   "band": 1,
+   "quelle": "Volumen 1, 8.3 La comprobación por captura de pantalla",
+   "wann": "Cuando el bot debe revisar el aspecto de un documento con capturas de pantalla antes de avisar de que ha «terminado» (apartado 8.3).",
+   "url": "https://daholl92.github.io/grok-bot-guia-instrucciones/bausteine/qualitaet/b1-k8-1.md",
+   "anker": "https://daholl92.github.io/grok-bot-guia-instrucciones/#b1-k8-1"
+  },
+  {
+   "id": "b1-k8-5",
+   "titel": "Plantilla: revisión a fondo",
+   "kategorie": "qualitaet",
+   "art": "pruefung",
+   "paket": "vollumfaenglich",
+   "reihenfolge_im_paket": 31,
+   "pakete": [
+    "vollumfaenglich"
+   ],
+   "nutzen": [
+    "calidad"
+   ],
+   "aufwand": "medio",
+   "risiko": "bajo",
+   "aendert": "hace revisar o probar, no cambia nada de lo existente",
+   "bots": "sirve también con un solo bot",
+   "voraussetzungen": [],
+   "alternative_zu": null,
+   "grundregeln_bezug": null,
+   "an_wen": "",
+   "band": 1,
+   "quelle": "Volumen 1, cómo incorporarlo",
+   "wann": "Cuando un bot debe repasar a fondo los puntos dudosos marcados (capítulo 8).",
+   "url": "https://daholl92.github.io/grok-bot-guia-instrucciones/bausteine/qualitaet/b1-k8-5.md",
+   "anker": "https://daholl92.github.io/grok-bot-guia-instrucciones/#b1-k8-5"
+  },
+  {
+   "id": "b2-k5-3",
+   "titel": "Construye tu pequeño vigilante: un script en lugar de una rutina",
+   "kategorie": "routinen",
+   "art": "skript",
+   "paket": "vollumfaenglich",
+   "reihenfolge_im_paket": 32,
+   "pakete": [
+    "vollumfaenglich"
+   ],
+   "nutzen": [
+    "ahorro"
+   ],
+   "aufwand": "grande",
+   "risiko": "medio",
+   "aendert": "construye un pequeño script y prepara archivos",
+   "bots": "sirve también con un solo bot",
+   "voraussetzungen": [
+    "b2-k5-2"
+   ],
+   "alternative_zu": null,
+   "grundregeln_bezug": null,
+   "an_wen": "a tu bot principal",
+   "band": 2,
+   "quelle": "Volumen 2, apartado 5.7 Tu propio pequeño vigilante",
+   "wann": "Cuando una rutina solo debe despertar a un bot si realmente hay algo nuevo (apartado 5.7).",
+   "url": "https://daholl92.github.io/grok-bot-guia-instrucciones/bausteine/routinen/b2-k5-3.md",
+   "anker": "https://daholl92.github.io/grok-bot-guia-instrucciones/#b2-k5-3"
+  },
+  {
+   "id": "b2-k8-4",
+   "titel": "Hacer que se construya un verificador de integridad",
+   "kategorie": "qualitaet",
+   "art": "skript",
+   "paket": "vollumfaenglich",
+   "reihenfolge_im_paket": 33,
+   "pakete": [
+    "vollumfaenglich"
+   ],
+   "nutzen": [
+    "calidad"
+   ],
+   "aufwand": "grande",
+   "risiko": "medio",
+   "aendert": "construye un pequeño script y prepara archivos",
+   "bots": "sirve también con un solo bot",
+   "voraussetzungen": [],
+   "alternative_zu": null,
+   "grundregeln_bezug": null,
+   "an_wen": "al bot que solo lee una selección",
+   "band": 2,
+   "quelle": "Volumen 2, apartado 8.7 Un bloqueo contra las omisiones silenciosas",
+   "wann": "Cuando un bot solo lee una selección y debe comprobar antes si está completa (apartado 8.7).",
+   "url": "https://daholl92.github.io/grok-bot-guia-instrucciones/bausteine/qualitaet/b2-k8-4.md",
+   "anker": "https://daholl92.github.io/grok-bot-guia-instrucciones/#b2-k8-4"
+  },
+  {
+   "id": "b2-k9-3",
+   "titel": "Archivo de recopilación mediante script",
+   "kategorie": "messen",
+   "art": "skript",
+   "paket": "vollumfaenglich",
+   "reihenfolge_im_paket": 34,
+   "pakete": [
+    "vollumfaenglich"
+   ],
+   "nutzen": [
+    "ahorro"
+   ],
+   "aufwand": "medio",
+   "risiko": "medio",
+   "aendert": "construye un pequeño script y prepara archivos",
+   "bots": "sirve también con un solo bot",
+   "voraussetzungen": [
+    "b2-k9-2"
+   ],
+   "alternative_zu": null,
+   "grundregeln_bezug": null,
+   "an_wen": "a tu bot principal",
+   "band": 2,
+   "quelle": "Volumen 2, apartado 9.3 Bloque 2: recopilar en lugar de cambiar enseguida; instrucción 9.6",
+   "wann": "Cuando las líneas de ahorro deben acabar automáticamente en un archivo de recopilación (instrucción 9.6, apartado 9.3).",
+   "url": "https://daholl92.github.io/grok-bot-guia-instrucciones/bausteine/messen/b2-k9-3.md",
+   "anker": "https://daholl92.github.io/grok-bot-guia-instrucciones/#b2-k9-3"
+  },
+  {
+   "id": "b2-k9-4",
+   "titel": "Lista semanal de propuestas de ahorro, solo informar",
+   "kategorie": "messen",
+   "art": "bericht",
+   "paket": "vollumfaenglich",
+   "reihenfolge_im_paket": 35,
+   "pakete": [
+    "vollumfaenglich"
+   ],
+   "nutzen": [
+    "ahorro"
+   ],
+   "aufwand": "medio",
+   "risiko": "bajo",
+   "aendert": "solo lee e informa, no cambia nada",
+   "bots": "sirve también con un solo bot",
+   "voraussetzungen": [
+    "b2-k9-3"
+   ],
+   "alternative_zu": null,
+   "grundregeln_bezug": null,
+   "an_wen": "a tu bot principal",
+   "band": 2,
+   "quelle": "Volumen 2, apartado 9.4 Bloque 3: la lista semanal de propuestas; instrucción 9.7",
+   "wann": "Cuando quieres cada semana una lista de las propuestas de ahorro más frecuentes (instrucción 9.7, apartado 9.4).",
+   "url": "https://daholl92.github.io/grok-bot-guia-instrucciones/bausteine/messen/b2-k9-4.md",
+   "anker": "https://daholl92.github.io/grok-bot-guia-instrucciones/#b2-k9-4"
+  },
+  {
+   "id": "b2-k9-10",
+   "titel": "Cinco preguntas sobre una propuesta de ahorro",
+   "kategorie": "messen",
+   "art": "pruefung",
+   "paket": "vollumfaenglich",
+   "reihenfolge_im_paket": 36,
+   "pakete": [
+    "vollumfaenglich"
+   ],
+   "nutzen": [
+    "calidad",
+    "ahorro"
+   ],
+   "aufwand": "pequeño",
+   "risiko": "bajo",
+   "aendert": "hace revisar o probar, no cambia nada de lo existente",
+   "bots": "tiene sentido solo con varios bots",
+   "voraussetzungen": [
+    "b2-k9-4"
+   ],
+   "alternative_zu": null,
+   "grundregeln_bezug": null,
+   "an_wen": "a un bot distinto del que hizo la propuesta",
+   "band": 2,
+   "quelle": "Volumen 2, apartado 9.5 Cinco preguntas antes de cada adopción; instrucción 9.8",
+   "wann": "Cuando un bot distinto del que hizo la propuesta debe revisar una propuesta de ahorro con cinco preguntas antes de que la adoptes (instrucción 9.8, apartado 9.5).",
+   "url": "https://daholl92.github.io/grok-bot-guia-instrucciones/bausteine/messen/b2-k9-10.md",
+   "anker": "https://daholl92.github.io/grok-bot-guia-instrucciones/#b2-k9-10"
+  },
+  {
+   "id": "b1-k12-1",
+   "titel": "Plantilla: rutina «Control de despilfarro»",
+   "kategorie": "routinen",
+   "art": "routine",
+   "paket": "vollumfaenglich",
+   "reihenfolge_im_paket": 37,
+   "pakete": [
+    "vollumfaenglich"
+   ],
+   "nutzen": [
+    "ahorro"
+   ],
+   "aufwand": "medio",
+   "risiko": "medio",
+   "aendert": "configura una ejecución recurrente que consume uso de forma continua",
+   "bots": "sirve también con un solo bot",
+   "voraussetzungen": [],
+   "alternative_zu": "b2-k5-1",
+   "grundregeln_bezug": null,
+   "an_wen": "",
+   "band": 1,
+   "quelle": "Volumen 1, 12.5 Cuándo compensa la automatización",
+   "wann": "Cuando una rutina debe buscar una vez por semana despilfarro en rutinas y encargos (apartado 12.5).",
+   "url": "https://daholl92.github.io/grok-bot-guia-instrucciones/bausteine/routinen/b1-k12-1.md",
+   "anker": "https://daholl92.github.io/grok-bot-guia-instrucciones/#b1-k12-1"
+  },
+  {
+   "id": "b1-anhang-7",
+   "titel": "Plantilla 7: informe matutino (capítulo 9)",
+   "kategorie": "routinen",
+   "art": "routine",
+   "paket": "vollumfaenglich",
+   "reihenfolge_im_paket": 38,
+   "pakete": [
+    "vollumfaenglich"
+   ],
+   "nutzen": [
+    "visión de conjunto"
+   ],
+   "aufwand": "medio",
+   "risiko": "medio",
+   "aendert": "configura una ejecución recurrente que consume uso de forma continua",
+   "bots": "sirve también con un solo bot",
+   "voraussetzungen": [],
+   "alternative_zu": null,
+   "grundregeln_bezug": null,
+   "an_wen": "",
+   "band": 1,
+   "quelle": "Volumen 1, apéndice",
+   "wann": "Cuando quieres un informe matutino breve como rutina (capítulo 9).",
+   "url": "https://daholl92.github.io/grok-bot-guia-instrucciones/bausteine/routinen/b1-anhang-7.md",
+   "anker": "https://daholl92.github.io/grok-bot-guia-instrucciones/#b1-anhang-7"
+  },
+  {
+   "id": "b2-k5-4",
+   "titel": "Configurar el aviso de activación, después del periodo de prueba",
+   "kategorie": "routinen",
+   "art": "routine",
+   "paket": "vollumfaenglich",
+   "reihenfolge_im_paket": 39,
+   "pakete": [
+    "vollumfaenglich"
+   ],
+   "nutzen": [
+    "ahorro"
+   ],
+   "aufwand": "medio",
+   "risiko": "medio",
+   "aendert": "configura una ejecución recurrente que consume uso de forma continua",
+   "bots": "sirve también con un solo bot",
+   "voraussetzungen": [
+    "b2-k5-3"
+   ],
+   "alternative_zu": null,
+   "grundregeln_bezug": null,
+   "an_wen": "al bot que ha construido el script; solo después del periodo de prueba",
+   "band": 2,
+   "quelle": "Volumen 2, apartado 5.7 Tu propio pequeño vigilante",
+   "wann": "Solo cuando el script vigilante haya superado el periodo de prueba y deba despertar realmente al bot (apartado 5.7).",
+   "url": "https://daholl92.github.io/grok-bot-guia-instrucciones/bausteine/routinen/b2-k5-4.md",
+   "anker": "https://daholl92.github.io/grok-bot-guia-instrucciones/#b2-k5-4"
+  },
+  {
+   "id": "b2-k9-8",
+   "titel": "Resumen semanal de eficiencia, solo informar",
+   "kategorie": "selbstverbesserung",
+   "art": "routine",
+   "paket": "vollumfaenglich",
+   "reihenfolge_im_paket": 40,
+   "pakete": [
+    "vollumfaenglich"
+   ],
+   "nutzen": [
+    "ahorro",
+    "eficiencia"
+   ],
+   "aufwand": "medio",
+   "risiko": "medio",
+   "aendert": "configura una ejecución recurrente que consume uso de forma continua",
+   "bots": "sirve también con un solo bot",
+   "voraussetzungen": [],
+   "alternative_zu": null,
+   "grundregeln_bezug": null,
+   "an_wen": "al bot que ejecuta tus encargos",
+   "band": 2,
+   "quelle": "Volumen 2, apartado 9.1 Bots que trabajan en sí mismos; instrucción 9.3",
+   "wann": "Cuando tu bot debe evaluar cada lunes qué encargos funcionaron a la primera y dónde surgieron repeticiones (instrucción 9.3, apartado 9.1).",
+   "url": "https://daholl92.github.io/grok-bot-guia-instrucciones/bausteine/selbstverbesserung/b2-k9-8.md",
+   "anker": "https://daholl92.github.io/grok-bot-guia-instrucciones/#b2-k9-8"
+  },
+  {
+   "id": "b2-k9-5",
+   "titel": "Análisis semanal de fricciones, solo informar",
+   "kategorie": "selbstverbesserung",
+   "art": "routine",
+   "paket": "vollumfaenglich",
+   "reihenfolge_im_paket": 41,
+   "pakete": [
+    "vollumfaenglich"
+   ],
+   "nutzen": [
+    "eficiencia"
+   ],
+   "aufwand": "medio",
+   "risiko": "medio",
+   "aendert": "configura una ejecución recurrente que consume uso de forma continua",
+   "bots": "sirve también con un solo bot",
+   "voraussetzungen": [],
+   "alternative_zu": null,
+   "grundregeln_bezug": null,
+   "an_wen": "al bot con el que más hablas",
+   "band": 2,
+   "quelle": "Volumen 2, apartado 9.7 Qué encuentra además un análisis de fricciones; instrucción 9.9",
+   "wann": "Cuando el bot con el que más hablas debe buscar una vez por semana puntos de fricción (instrucción 9.9, apartado 9.7).",
+   "url": "https://daholl92.github.io/grok-bot-guia-instrucciones/bausteine/selbstverbesserung/b2-k9-5.md",
+   "anker": "https://daholl92.github.io/grok-bot-guia-instrucciones/#b2-k9-5"
+  },
+  {
+   "id": "b2-k9-11",
+   "titel": "Revisión mensual de actualizaciones, solo informar",
+   "kategorie": "selbstverbesserung",
+   "art": "routine",
+   "paket": "vollumfaenglich",
+   "reihenfolge_im_paket": 42,
+   "pakete": [
+    "vollumfaenglich"
+   ],
+   "nutzen": [
+    "eficiencia"
+   ],
+   "aufwand": "medio",
+   "risiko": "medio",
+   "aendert": "configura una ejecución recurrente que consume uso de forma continua",
+   "bots": "sirve también con un solo bot",
+   "voraussetzungen": [],
+   "alternative_zu": null,
+   "grundregeln_bezug": null,
+   "an_wen": "a tu bot de actualizaciones o a tu bot principal",
+   "band": 2,
+   "quelle": "Volumen 2, apartado 9.10 Mantener los bots al día automáticamente; instrucción 9.10",
+   "wann": "Cuando tu bot debe buscar una vez al mes novedades y actualizaciones de Grok Bot que podrían mejorar tu sistema (instrucción 9.10, apartado 9.10).",
+   "url": "https://daholl92.github.io/grok-bot-guia-instrucciones/bausteine/selbstverbesserung/b2-k9-11.md",
+   "anker": "https://daholl92.github.io/grok-bot-guia-instrucciones/#b2-k9-11"
+  },
+  {
+   "id": "b2-k7-2",
+   "titel": "Ordenar la memoria",
+   "kategorie": "profile",
+   "art": "aufraeumen",
+   "paket": "vollumfaenglich",
+   "reihenfolge_im_paket": 43,
+   "pakete": [
+    "vollumfaenglich"
+   ],
+   "nutzen": [
+    "ahorro"
+   ],
+   "aufwand": "grande",
+   "risiko": "más alto",
+   "aendert": "borra o mueve entradas (solo después de una copia de seguridad y de tu sí)",
+   "bots": "a cada bot por separado (basta con un bot)",
+   "voraussetzungen": [],
+   "alternative_zu": null,
+   "grundregeln_bezug": null,
+   "an_wen": "al bot cuya memoria vas a ordenar",
+   "band": 2,
+   "quelle": "Volumen 2, apartado 7.5 Limpiar la memoria con regularidad y de forma segura",
+   "wann": "Cuando quieres ordenar la memoria de un bot. El bot guarda antes una copia de todo y solo borra después de tu sí (apartado 7.5).",
+   "url": "https://daholl92.github.io/grok-bot-guia-instrucciones/bausteine/profile/b2-k7-2.md",
+   "anker": "https://daholl92.github.io/grok-bot-guia-instrucciones/#b2-k7-2"
+  },
+  {
+   "id": "b1-k2-3",
+   "titel": "Plantilla: un informe que puedes comprobar",
+   "kategorie": "grundregeln",
+   "art": "regel",
+   "paket": "schlank",
+   "reihenfolge_im_paket": null,
+   "pakete": [
+    "schlank",
+    "mittel",
+    "vollumfaenglich"
+   ],
+   "hinweis": "ya incluido en las reglas básicas: sin tarjeta propia",
+   "grundregeln_bezug": {
+    "art": "voll",
+    "bausteine": [
+     "grundregeln-sicherheit"
+    ]
+   },
+   "band": 1,
+   "quelle": "Volumen 1, 2.4 Confianza a base de comprobar",
+   "wann": "Cuando quieres un informe que puedas comprobar, en lugar de un aviso en el que tengas que creer (apartado 2.4).",
+   "url": "https://daholl92.github.io/grok-bot-guia-instrucciones/bausteine/grundregeln/b1-k2-3.md",
+   "anker": "https://daholl92.github.io/grok-bot-guia-instrucciones/#b1-k2-3"
+  },
+  {
+   "id": "b2-k4-1",
+   "titel": "Introduce la regla de los dos errores",
+   "kategorie": "grundregeln",
+   "art": "regel",
+   "paket": "schlank",
+   "reihenfolge_im_paket": null,
+   "pakete": [
+    "schlank",
+    "mittel",
+    "vollumfaenglich"
+   ],
+   "hinweis": "ya incluido en las reglas básicas: sin tarjeta propia",
+   "grundregeln_bezug": {
+    "art": "voll",
+    "bausteine": [
+     "grundregeln-sicherheit"
+    ]
+   },
+   "band": 2,
+   "quelle": "Volumen 2, apartado 4.7 La regla de los dos errores",
+   "wann": "Cuando un bot debe detenerse y avisar tras dos errores iguales, en lugar de seguir probando. La regla ya está en el bloque «Reglas básicas de seguridad» (apartado 4.7).",
+   "url": "https://daholl92.github.io/grok-bot-guia-instrucciones/bausteine/grundregeln/b2-k4-1.md",
+   "anker": "https://daholl92.github.io/grok-bot-guia-instrucciones/#b2-k4-1"
+  },
+  {
+   "id": "b1-k2-1",
+   "titel": "La pregunta",
+   "kategorie": "lernen",
+   "art": "gegenbeispiel",
+   "paket": null,
+   "pakete": [],
+   "hinweis": "material de aprendizaje: en ningún paquete",
+   "variante_von": null,
+   "band": 1,
+   "quelle": "Volumen 1, 2.1 Delegar en lugar de preguntar",
+   "url": "https://daholl92.github.io/grok-bot-guia-instrucciones/bausteine/lernen/b1-k2-1.md",
+   "anker": "https://daholl92.github.io/grok-bot-guia-instrucciones/#b1-k2-1"
+  },
+  {
+   "id": "b1-k2-2",
+   "titel": "El encargo",
+   "kategorie": "lernen",
+   "art": "beispiel",
+   "paket": null,
+   "pakete": [],
+   "hinweis": "material de aprendizaje: en ningún paquete",
+   "variante_von": "b1-anhang-1",
+   "band": 1,
+   "quelle": "Volumen 1, 2.1 Delegar en lugar de preguntar",
+   "url": "https://daholl92.github.io/grok-bot-guia-instrucciones/bausteine/lernen/b1-k2-2.md",
+   "anker": "https://daholl92.github.io/grok-bot-guia-instrucciones/#b1-k2-2"
+  },
+  {
+   "id": "b1-k3-1",
+   "titel": "Hazlo ya: tu primera tarea de verdad",
+   "kategorie": "lernen",
+   "art": "uebung",
+   "paket": null,
+   "pakete": [],
+   "hinweis": "material de aprendizaje: en ningún paquete",
+   "variante_von": null,
+   "band": 1,
+   "quelle": "Volumen 1, paso 5: La primera tarea de verdad",
+   "url": "https://daholl92.github.io/grok-bot-guia-instrucciones/bausteine/lernen/b1-k3-1.md",
+   "anker": "https://daholl92.github.io/grok-bot-guia-instrucciones/#b1-k3-1"
+  },
+  {
+   "id": "b1-k3-2",
+   "titel": "Descripción modelo: Resumidor",
+   "kategorie": "lernen",
+   "art": "beispiel",
+   "paket": null,
+   "pakete": [],
+   "hinweis": "material de aprendizaje: en ningún paquete",
+   "variante_von": null,
+   "band": 1,
+   "quelle": "Volumen 1, paso 2: Escribir la descripción",
+   "url": "https://daholl92.github.io/grok-bot-guia-instrucciones/bausteine/lernen/b1-k3-2.md",
+   "anker": "https://daholl92.github.io/grok-bot-guia-instrucciones/#b1-k3-2"
+  },
+  {
+   "id": "b1-k3-3",
+   "titel": "Hazlo ya: una regla que se queda",
+   "kategorie": "lernen",
+   "art": "uebung",
+   "paket": null,
+   "pakete": [],
+   "hinweis": "material de aprendizaje: en ningún paquete",
+   "variante_von": null,
+   "band": 1,
+   "quelle": "Volumen 1, paso 4: Juega con él",
+   "url": "https://daholl92.github.io/grok-bot-guia-instrucciones/bausteine/lernen/b1-k3-3.md",
+   "anker": "https://daholl92.github.io/grok-bot-guia-instrucciones/#b1-k3-3"
+  },
+  {
+   "id": "b1-k3-4",
+   "titel": "Skill «Resumen»",
+   "kategorie": "lernen",
+   "art": "uebung",
+   "paket": null,
+   "pakete": [],
+   "hinweis": "material de aprendizaje: en ningún paquete",
+   "variante_von": null,
+   "band": 1,
+   "quelle": "Volumen 1, paso 5: Un primer skill (para curiosos)",
+   "url": "https://daholl92.github.io/grok-bot-guia-instrucciones/bausteine/lernen/b1-k3-4.md",
+   "anker": "https://daholl92.github.io/grok-bot-guia-instrucciones/#b1-k3-4"
+  },
+  {
+   "id": "b1-k4-1",
+   "titel": "Ejemplo de instrucciones: revisión tipográfica",
+   "kategorie": "lernen",
+   "art": "beispiel",
+   "paket": null,
+   "pakete": [],
+   "hinweis": "material de aprendizaje: en ningún paquete",
+   "variante_von": "b1-anhang-1",
+   "band": 1,
+   "quelle": "Volumen 1, aviso: ¿a quién avisa de qué, y cuándo?",
+   "url": "https://daholl92.github.io/grok-bot-guia-instrucciones/bausteine/lernen/b1-k4-1.md",
+   "anker": "https://daholl92.github.io/grok-bot-guia-instrucciones/#b1-k4-1"
+  },
+  {
+   "id": "b1-k4-2",
+   "titel": "La versión floja",
+   "kategorie": "lernen",
+   "art": "gegenbeispiel",
+   "paket": null,
+   "pakete": [],
+   "hinweis": "material de aprendizaje: en ningún paquete",
+   "variante_von": null,
+   "band": 1,
+   "quelle": "Volumen 1, aviso: ¿a quién avisa de qué, y cuándo?",
+   "url": "https://daholl92.github.io/grok-bot-guia-instrucciones/bausteine/lernen/b1-k4-2.md",
+   "anker": "https://daholl92.github.io/grok-bot-guia-instrucciones/#b1-k4-2"
+  },
+  {
+   "id": "b1-k4-3",
+   "titel": "Hazlo ya: tus primeras instrucciones a medida",
+   "kategorie": "lernen",
+   "art": "uebung",
+   "paket": null,
+   "pakete": [],
+   "hinweis": "material de aprendizaje: en ningún paquete",
+   "variante_von": null,
+   "band": 1,
+   "quelle": "Volumen 1, aviso: ¿a quién avisa de qué, y cuándo?",
+   "url": "https://daholl92.github.io/grok-bot-guia-instrucciones/bausteine/lernen/b1-k4-3.md",
+   "anker": "https://daholl92.github.io/grok-bot-guia-instrucciones/#b1-k4-3"
+  },
+  {
+   "id": "b1-k4-4",
+   "titel": "Perfil modelo: Bot de Tipografía",
+   "kategorie": "lernen",
+   "art": "beispiel",
+   "paket": null,
+   "pakete": [],
+   "hinweis": "material de aprendizaje: en ningún paquete",
+   "variante_von": "b1-anhang-2",
+   "band": 1,
+   "quelle": "Volumen 1, 4.3 Perfil y descripción: darle un rol al bot",
+   "url": "https://daholl92.github.io/grok-bot-guia-instrucciones/bausteine/lernen/b1-k4-4.md",
+   "anker": "https://daholl92.github.io/grok-bot-guia-instrucciones/#b1-k4-4"
+  },
+  {
+   "id": "b1-k5-2",
+   "titel": "Aviso final débil y fuerte",
+   "kategorie": "lernen",
+   "art": "gegenbeispiel",
+   "paket": null,
+   "pakete": [],
+   "hinweis": "material de aprendizaje: en ningún paquete",
+   "variante_von": null,
+   "band": 1,
+   "quelle": "Volumen 1, 5.3 Vías de aviso: quién le dice qué a quién",
+   "url": "https://daholl92.github.io/grok-bot-guia-instrucciones/bausteine/lernen/b1-k5-2.md",
+   "anker": "https://daholl92.github.io/grok-bot-guia-instrucciones/#b1-k5-2"
+  },
+  {
+   "id": "b1-k5-3",
+   "titel": "Modelo: obligación de aviso (memoria compartida)",
+   "kategorie": "lernen",
+   "art": "beispiel",
+   "paket": null,
+   "pakete": [],
+   "hinweis": "material de aprendizaje: en ningún paquete",
+   "variante_von": "b1-anhang-4",
+   "band": 1,
+   "quelle": "Volumen 1, 5.3 Vías de aviso: quién le dice qué a quién",
+   "url": "https://daholl92.github.io/grok-bot-guia-instrucciones/bausteine/lernen/b1-k5-3.md",
+   "anker": "https://daholl92.github.io/grok-bot-guia-instrucciones/#b1-k5-3"
+  },
+  {
+   "id": "b1-k5-4",
+   "titel": "Modelo: entrega al siguiente bot",
+   "kategorie": "lernen",
+   "art": "beispiel",
+   "paket": null,
+   "pakete": [],
+   "hinweis": "material de aprendizaje: en ningún paquete",
+   "variante_von": "b1-anhang-5",
+   "band": 1,
+   "quelle": "Volumen 1, 5.4 Entregas que no pierden nada",
+   "url": "https://daholl92.github.io/grok-bot-guia-instrucciones/bausteine/lernen/b1-k5-4.md",
+   "anker": "https://daholl92.github.io/grok-bot-guia-instrucciones/#b1-k5-4"
+  },
+  {
+   "id": "b1-k6-1",
+   "titel": "Modelo: normas de la casa para tu equipo de control de salida",
+   "kategorie": "lernen",
+   "art": "beispiel",
+   "paket": null,
+   "pakete": [],
+   "hinweis": "material de aprendizaje: en ningún paquete",
+   "variante_von": "b1-anhang-3",
+   "band": 1,
+   "quelle": "Volumen 1, 6.3 Reglas estrictas y preferencias",
+   "url": "https://daholl92.github.io/grok-bot-guia-instrucciones/bausteine/lernen/b1-k6-1.md",
+   "anker": "https://daholl92.github.io/grok-bot-guia-instrucciones/#b1-k6-1"
+  },
+  {
+   "id": "b1-k6-2",
+   "titel": "Regla floja y regla fuerte",
+   "kategorie": "lernen",
+   "art": "gegenbeispiel",
+   "paket": null,
+   "pakete": [],
+   "hinweis": "material de aprendizaje: en ningún paquete",
+   "variante_von": null,
+   "band": 1,
+   "quelle": "Volumen 1, 6.4 La anatomía de una buena regla",
+   "url": "https://daholl92.github.io/grok-bot-guia-instrucciones/bausteine/lernen/b1-k6-2.md",
+   "anker": "https://daholl92.github.io/grok-bot-guia-instrucciones/#b1-k6-2"
+  },
+  {
+   "id": "b1-k8-2",
+   "titel": "Perfil modelo: segundo lector",
+   "kategorie": "lernen",
+   "art": "beispiel",
+   "paket": null,
+   "pakete": [],
+   "hinweis": "material de aprendizaje: en ningún paquete",
+   "variante_von": "b1-anhang-6",
+   "band": 1,
+   "quelle": "Volumen 1, 8.4 La segunda lectura",
+   "url": "https://daholl92.github.io/grok-bot-guia-instrucciones/bausteine/lernen/b1-k8-2.md",
+   "anker": "https://daholl92.github.io/grok-bot-guia-instrucciones/#b1-k8-2"
+  },
+  {
+   "id": "b1-k9-1",
+   "titel": "Plantilla: rutina «Informe matutino»",
+   "kategorie": "lernen",
+   "art": "beispiel",
+   "paket": null,
+   "pakete": [],
+   "hinweis": "material de aprendizaje: en ningún paquete",
+   "variante_von": "b1-anhang-7",
+   "band": 1,
+   "quelle": "Volumen 1, 9.6 Tu informe matutino",
+   "url": "https://daholl92.github.io/grok-bot-guia-instrucciones/bausteine/lernen/b1-k9-1.md",
+   "anker": "https://daholl92.github.io/grok-bot-guia-instrucciones/#b1-k9-1"
+  },
+  {
+   "id": "b1-k9-2",
+   "titel": "Hazlo ya: el primer informe matutino",
+   "kategorie": "lernen",
+   "art": "uebung",
+   "paket": null,
+   "pakete": [],
+   "hinweis": "material de aprendizaje: en ningún paquete",
+   "variante_von": null,
+   "band": 1,
+   "quelle": "Volumen 1, 9.6 Tu informe matutino",
+   "url": "https://daholl92.github.io/grok-bot-guia-instrucciones/bausteine/lernen/b1-k9-2.md",
+   "anker": "https://daholl92.github.io/grok-bot-guia-instrucciones/#b1-k9-2"
+  },
+  {
+   "id": "b1-k10-3",
+   "titel": "Plantilla: registro de tiempos como norma de la casa",
+   "kategorie": "lernen",
+   "art": "beispiel",
+   "paket": null,
+   "pakete": [],
+   "hinweis": "material de aprendizaje: en ningún paquete",
+   "variante_von": "b1-anhang-8",
+   "band": 1,
+   "quelle": "Volumen 1, 10.4 El enigma de la estimación de tiempo",
+   "url": "https://daholl92.github.io/grok-bot-guia-instrucciones/bausteine/lernen/b1-k10-3.md",
+   "anker": "https://daholl92.github.io/grok-bot-guia-instrucciones/#b1-k10-3"
+  },
+  {
+   "id": "b1-k11-1",
+   "titel": "Plantilla: perfil del Bot de Correo",
+   "kategorie": "lernen",
+   "art": "beispiel",
+   "paket": null,
+   "pakete": [],
+   "hinweis": "material de aprendizaje: en ningún paquete",
+   "variante_von": "b1-anhang-9",
+   "band": 1,
+   "quelle": "Volumen 1, 11.1 La guardia de la bandeja de entrada",
+   "url": "https://daholl92.github.io/grok-bot-guia-instrucciones/bausteine/lernen/b1-k11-1.md",
+   "anker": "https://daholl92.github.io/grok-bot-guia-instrucciones/#b1-k11-1"
+  },
+  {
+   "id": "b1-k13-2",
+   "titel": "Plantilla: registro de incidencias",
+   "kategorie": "lernen",
+   "art": "beispiel",
+   "paket": null,
+   "pakete": [],
+   "hinweis": "material de aprendizaje: en ningún paquete",
+   "variante_von": "b1-anhang-10",
+   "band": 1,
+   "quelle": "Volumen 1, 13.6 Tu registro de incidencias",
+   "url": "https://daholl92.github.io/grok-bot-guia-instrucciones/bausteine/lernen/b1-k13-2.md",
+   "anker": "https://daholl92.github.io/grok-bot-guia-instrucciones/#b1-k13-2"
+  },
+  {
+   "id": "b1-k14-2",
+   "titel": "Plantilla: comparación de antes y después",
+   "kategorie": "lernen",
+   "art": "beispiel",
+   "paket": null,
+   "pakete": [],
+   "hinweis": "material de aprendizaje: en ningún paquete",
+   "variante_von": "b1-anhang-11",
+   "band": 1,
+   "quelle": "Volumen 1, 14.5 De la diferencia a la regla",
+   "url": "https://daholl92.github.io/grok-bot-guia-instrucciones/bausteine/lernen/b1-k14-2.md",
+   "anker": "https://daholl92.github.io/grok-bot-guia-instrucciones/#b1-k14-2"
+  },
+  {
+   "id": "b1-k16-2",
+   "titel": "Plantilla: rutina para la entrada de manuscritos",
+   "kategorie": "praxis",
+   "art": "routine",
+   "paket": null,
+   "pakete": [],
+   "hinweis": "material de aprendizaje: en ningún paquete",
+   "variante_von": null,
+   "band": 1,
+   "quelle": "Volumen 1, un ejemplo de mi empresa: la entrada de manuscritos",
+   "url": "https://daholl92.github.io/grok-bot-guia-instrucciones/bausteine/praxis/b1-k16-2.md",
+   "anker": "https://daholl92.github.io/grok-bot-guia-instrucciones/#b1-k16-2"
+  },
+  {
+   "id": "b2-k7-1",
+   "titel": "Modelo: una regla con motivo y fecha de revisión",
+   "kategorie": "profile",
+   "art": "beispiel",
+   "paket": null,
+   "pakete": [],
+   "hinweis": "material de aprendizaje: en ningún paquete",
+   "variante_von": "b2-k7-4",
+   "band": 2,
+   "quelle": "Volumen 2, apartado 7.4 Reglas que no quedan anticuadas: ámbito de aplicación, punto de medición, motivo, fecha de revisión",
+   "url": "https://daholl92.github.io/grok-bot-guia-instrucciones/bausteine/profile/b2-k7-1.md",
+   "anker": "https://daholl92.github.io/grok-bot-guia-instrucciones/#b2-k7-1"
+  }
+ ]
+}

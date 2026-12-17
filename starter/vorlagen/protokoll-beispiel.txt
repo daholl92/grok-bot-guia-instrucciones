@@ -1,0 +1,4 @@
+26.11. 07:02 | Investigación | Informe de mercado primavera | START | – | Encargo aceptado, empieza la búsqueda
+26.11. 07:18 | Investigación | Informe de mercado primavera | FORTSCHRITT | – | Doce fuentes revisadas, lista en gemeinsam/recherche/quellen-fruehjahr.md
+26.11. 07:41 | Investigación | Informe de mercado primavera | FERTIG | 100 % | Informe en gemeinsam/recherche/markt-fruehjahr.md
+26.11. 09:41 | Redactor | Revisar página de producto | FRAGE | – | Qué nivel de precio debe ir en el texto, véase gemeinsam/texte/produktseite-entwurf.md

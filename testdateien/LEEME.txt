@@ -1,0 +1,8 @@
+Archivos de prueba de la guía de Grok Bot, volumen 1
+Todos los nombres, empresas, direcciones, importes y textos son ficticios.
+
+Capítulo 2 (primer encargo): Cotizacion_muestra.docx
+Capítulo 3 (primera tarea de verdad): Carta_muestra_plazos.docx
+Capítulo 4 (prueba de tipografía): Prueba_Tipografia_v1.0.docx, solución: Solucion_Prueba_Tipografia.docx
+Capítulo 4 (primera prueba con tres errores): Cotizacion_muestra_tres_errores.docx, solución: Solucion_Cotizacion_muestra_tres_errores.docx
+Capítulo 7 (comprobador de datos obligatorios): Cotizacion_prueba_1.docx a Cotizacion_prueba_3.docx, solución: Solucion_Cotizaciones_prueba.docx
